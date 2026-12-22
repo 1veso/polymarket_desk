@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-07T19:33:41.240835+01:00",
+  "identities": {
+    "9383": {
+      "net": "net:[4026531840]",
+      "cgroup": "0::/agent"
+    },
+    "9379": {
+      "net": "net:[4026531840]",
+      "cgroup": "0::/agent"
+    },
+    "9351": {
+      "net": "net:[4026531840]",
+      "cgroup": "0::/agent"
+    },
+    "11625": {
+      "net": "net:[4026531840]",
+      "cgroup": "0::/interactive/browser"
+    },
+    "11726": {
+      "net": "net:[4026531840]",
+      "cgroup": "0::/interactive/browser"
+    }
+  },
+  "/healthz": 200,
+  "/": 401,
+  "autostart_target_executable": true,
+  "runtime_executable": true
+}

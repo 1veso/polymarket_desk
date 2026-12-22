@@ -1,0 +1,22 @@
+{
+ "source": "held-out backtest, enabled-plays-only run (ESTIMATE, trade-tape proxy)",
+ "fingerprint": "11ff44ac8882b28d",
+ "enabled_plays": [
+  "B",
+  "C"
+ ],
+ "plays": {
+  "B": {
+   "entries_per_window": 0.19011,
+   "fill_rate": 0.369,
+   "pnl_per_window": 0.04088,
+   "pnl_per_entry": 0.58274
+  },
+  "C": {
+   "entries_per_window": 0.16591,
+   "fill_rate": 0.4715,
+   "pnl_per_window": 0.16558,
+   "pnl_per_entry": 2.11686
+  }
+ }
+}

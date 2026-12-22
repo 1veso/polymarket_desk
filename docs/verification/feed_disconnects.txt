@@ -1,0 +1,29 @@
+FEED DISCONNECT CLASSIFICATION — data/market_data.db:feed_events (read-only), desk session 2026-11-02, times Europe/Berlin
+Generated 2026-11-02 ~20:30 Berlin. 42 'disconnected' events total (40 CLOB, 1 Binance, 1 RTDS).
+
+Endpoints (all public, no credentials, no wallet):
+  CLOB market data  wss://ws-subscriptions-clob.polymarket.com/ws/market
+                    subscribe {"assets_ids":[...], "type":"market", "custom_feature_enabled":true}; dynamic
+                    {"operation":"subscribe"|"unsubscribe","assets_ids":[...]} ; messages: book / price_change / last_trade_price /
+                    tick_size_change / best_bid_ask (JSON). Market channel is public by design (no auth object needed).
+  Reference         wss://ws-live-data.polymarket.com (RTDS, legacy), topic crypto_prices_twap_sixty (+ crypto_prices_chainlink),
+                    filter symbol btc/usd; desk re-subscribes every 5 s. Public stream; Polymarket documents no auth for it.
+  Binance           wss://stream.binance.com:443 BTCUSDT aggTrade (model input only; NEVER used as the settlement reference).
+
+| class | count | when | cause | fix |
+|---|---|---|---|---|
+| A. self-inflicted "book checksum drift -> resync" | 29 | 17:55:42, 17:55:48, 17:59:48, 18:00:05-18:01:29 (26 in 84 s) | desk's own BBO cross-check: after a reconnect, books of tokens no longer subscribed kept their old mismatch flag, so every new connection immediately re-raised -> resync loop | books cleared on every connect; drift check only on subscribed tokens; first remedy is a per-token unsubscribe+subscribe (fresh `book` snapshot, verified ~90 ms), full reconnect only if drift persists <60 s after that or no snapshot within 10 s. Tests: test_bbo_drift_resubscribes_one_token_then_full_resync, test_drift_again_after_resubscribe_forces_reconnect, test_unsubscribed_stale_book_cannot_trigger_resync_loop |
+| B. server close 1013 "slow consumer: send buffer full" | 8 | 18:02:42, 18:04:13, 19:17:33, 19:45:54, 19:52:45, 19:53:45, 19:55:14, 20:13:36 | the desk did not read fast enough; 19:30-19:34 CLOB recv-minus-exchange lag reached ~41 s while Binance was normal -> desk-side backlog (event loop busy). Exact blocking call is NOT recoverable from retained logs (only INFO lines kept). Main suspect: synchronous SQLite batch writes on the event loop | writes moved to a worker thread (asyncio.to_thread, own WAL connection); per-message processing time + clob lag + loop lag instrumentation; stall watchdog dumps the main-thread stack if the loop stalls >10 s; NEW ENTRY GATES: no new orders while CLOB lag >2 s or loop lag >1 s (before this a 30 s backlog still looked "fresh" because book age was measured at receive time). Test: test_clob_backlog_and_loop_lag_block_new_entries |
+| C. abnormal close without close frame (ConnectionClosedError(None)) | 3 CLOB + 1 RTDS | 18:13:22, 19:34:24, 20:24:12 (CLOB); 20:26:11 (RTDS) | remote/network drop (no close code). Not attributable to the desk | bounded exponential backoff (1 s doubling, cap 30 s, reset on connect); observed reconnect 1.4 s; full fresh snapshot on reconnect |
+| D. Binance ConnectionResetError | 1 | 17:55:05 | TCP reset from remote | same backoff |
+| E. 19:21-19:26 stall | - | 19:21-19:26 | supervisor killed the hung service at 19:23 (heartbeat stale). No stack retained | watchdog now logs "EVENT LOOP STALLED" with the main-thread stack; supervisor kill now raises a deduplicated Telegram FAULT |
+
+Gap handling (all classes): on disconnect the executor's gap listener cancels resting orders; prints received before clob_continuous_since are
+ignored (no replayed messages); Guard blocks new entries until the CLOB is reconnected, books re-synced from a fresh snapshot, and
+lag/loop gates pass. Each affected 5-minute window gets a flag in data/market_data.db:window_quality (e.g. clob_disconnect,
+clob_resub, max_clob_lag_ms, max_loop_lag_ms). Test: test_disconnect_flags_window_quality_and_writer_persists.
+
+After the feed-fix restart (20:17:39, and 20:22:16) up to 20:30: 1 CLOB + 1 RTDS class-C drop, each reconnected in 1.4 s; zero
+class A/B events; heartbeat clob_lag_ms 63, loop_lag_ms 1. This is ~13 minutes of evidence only.
+Reference correspondence: docs/verification/reference_feed_check.txt (50/52 boundary points identical to Gamma official
+priceToBeat/finalPrice; the 2 missing points fall inside the 19:21-19:26 stall; Binance never substituted).

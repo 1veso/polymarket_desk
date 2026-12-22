@@ -1,0 +1,67 @@
+=== 2026-11-02T20:07:29+01:00 sandbox /tmp/btc5m-ctest (copy of code, own DB, manual halt set, no Telegram creds)
+== A. 10 concurrent bin/start.sh, 3 rounds
+round 1: supervisors=1 services=1  outputs:       9 already running (supervisor pid N);      1 started supervisor pid N;
+stopped
+stop took 1s; supervisors=0 services=0
+round 2: supervisors=1 services=1  outputs:       9 already running (supervisor pid N);      1 started supervisor pid N;
+stopped
+stop took 1s; supervisors=0 services=0
+round 3: supervisors=1 services=1  outputs:       9 already running (supervisor pid N);      1 started supervisor pid N;
+== B. direct duplicate attempts while running
+2026-11-02T20:07:47+01:00 supervisor already running (lock held) -> exit
+supervisor.sh rc=1
+desk.py run rc=3: app ERROR another desk service holds run/service.lock -> refusing to start a duplicate
+supervisors=1 services=1
+== C. supervisor SIGKILLed, service orphaned
+supervisors=0 services=1
+WARNING: a service process holds run/service.lock without a supervisor (orphan); not starting another
+start.sh rc=2  supervisors=0 services=1
+orphan stopped: supervisors=0 services=0
+started supervisor pid 233108
+supervisors=1 services=1
+stopped
+== D. hang x2 + crash x1 (HB_STALE_S=10 GRACE_S=15)
+started supervisor pid 233234
+SIGSTOP service 233245 (simulated hang #1)
+new service 233639; supervisors=1 services=1
+SIGSTOP service 233639 (simulated hang #2)
+new service 234074; supervisors=1 services=1
+SIGKILL service 234074 (simulated crash -> 3rd exit in 10 min = crash loop backoff 60s)
+new service 234752; supervisors=1 services=1
+2026-11-02T20:08:16+01:00 supervisor: heartbeat stale 17s -> killing 233245
+2026-11-02T20:08:16+01:00 supervisor: FAULT heartbeat_kill: service pid 233245 heartbeat stale 17s; killed and restarted by supervisor
+2026-11-02T20:08:26+01:00 supervisor: service exited rc=137
+2026-11-02T20:08:54+01:00 supervisor: heartbeat stale 12s -> killing 233639
+2026-11-02T20:08:54+01:00 supervisor: FAULT heartbeat_kill: service pid 233639 heartbeat stale 12s; killed and restarted by supervisor
+2026-11-02T20:09:04+01:00 supervisor: service exited rc=137
+2026-11-02T20:09:22+01:00 supervisor: service exited rc=137
+2026-11-02T20:09:22+01:00 supervisor: FAULT service_exit: service pid 234074 exited unexpectedly rc=137
+2026-11-02T20:09:22+01:00 supervisor: crash loop (3 exits/10min) -> direct fault flush, backoff 60s
+-- outbox fault rows
+(16, 'fault-heartbeat_kill-2026110220', 'FAULT: SUPERVISOR KILLED A HUNG SERVICE at 20:08:16 Berlin. service pid 233245 heartbeat stale 17s; killed and restarted')
+(19, 'fault-service_exit-2026110220', 'FAULT: SERVICE EXITED UNEXPECTEDLY at 20:09:22 Berlin. service pid 234074 exited unexpectedly rc=137. Open orders were c')
+2026-11-02 20:05:27,520 notifier WARNING fault record 1793646324412036613-heartbeat_kill.json -> deduplicated
+2026-11-02 20:08:29,980 notifier WARNING fault record 1793646496853159629-heartbeat_kill.json -> alert queued
+2026-11-02 20:09:08,033 notifier WARNING fault record 1793646534904291916-heartbeat_kill.json -> deduplicated
+stopped
+stop took 1s; supervisors=0 services=0
+=== 2026-11-02T20:19:02+01:00 E. simulated power loss (SIGKILL supervisor+service together), then cold start
+started supervisor pid 241564
+before: supervisor=241564 service=241575
+after SIGKILL: supervisors=0 services=0; stale files: heartbeat.json service.pid supervisor.pid 
+started supervisor pid 241878
+cold start: supervisors=1 services=1
+2026-11-02 20:08:29,980 app INFO service started (pid 233639); restart recovery cancelled 0 order(s); cash $1000.00 reserved $0.00 open cost $0.00; halts: manual halt: sandbox: concurrency test only
+2026-11-02 20:09:08,033 app INFO service started (pid 234074); restart recovery cancelled 0 order(s); cash $1000.00 reserved $0.00 open cost $0.00; halts: manual halt: sandbox: concurrency test only
+2026-11-02 20:19:02,507 app INFO service started (pid 241575); restart recovery cancelled 0 order(s); cash $1000.00 reserved $0.00 open cost $0.00; halts: manual halt: sandbox: concurrency test only
+service: running  supervisor pid: 241878
+status:  halted — manual halt: sandbox: concurrency test only
+halts:   ['manual halt: sandbox: concurrency test only']   working orders 0  open positions 0
+stopped
+final: supervisors=0 services=0
+(25, 'status', '[btc5m PAPER] status starting -> halted: manual halt: sandbox: concurrency test only', None, None)
+(24, 'status', '[btc5m PAPER] status starting -> halted: manual halt: sandbox: concurrency test only', None, None)
+(23, 'fault', '[btc5m PAPER] restarted after an UNCLEAN stop (crash/kill/box restart): service started (pid 241889); restart recovery cancelled 0 order(s); cash $1000.00 reserved $0.00 open cost $0.00; halts: manual', None, None)
+=== 2026-11-02T20:21:31+01:00 F. status-alert dedupe across restarts while halted
+3 restarts while halted -> new outbox rows: 1
+  (26, 'status', '[btc5m PAPER] status starting -> halted: manual halt: sandbox: concurrency test only', 'status-halted-0cba4cacb1-20261102')

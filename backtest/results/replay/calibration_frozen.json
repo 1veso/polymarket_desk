@@ -1,0 +1,13 @@
+{
+ "frozen_at": "2026-11-02T21:18:34+01:00",
+ "fit_on": "dev split only (Berlin 2026-10-03..10-22)",
+ "dev_result_sha": "c6f419d01330358c",
+ "method": "p' = Phi(Phi^-1(p_model)/k), k by min log-loss on dev samples at 60/120/180/240 s",
+ "n": 23036,
+ "k_dev": 1.34,
+ "logloss_dev_raw": 0.42897,
+ "logloss_dev_fit": 0.41783,
+ "live_config_VOL_MULT": 1.0,
+ "applied_to_trading": false,
+ "note": "Diagnostic only. The forward desk keeps VOL_MULT=1.0; adopting k would change the model version and open a new epoch."
+}

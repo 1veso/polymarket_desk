@@ -1,0 +1,4711 @@
+{
+  "captured_at": "2026-11-07T19:22:50.880000+01:00",
+  "original_report_enqueued": "2026-11-02T23:00:19.354000+01:00",
+  "original_report_sent": "2026-11-02T23:00:20.004000+01:00",
+  "atomic_historical_cutoff": "not recorded; enqueue is upper bound, not an exact database snapshot timestamp",
+  "feed_classification": {
+    "rtds": {
+      "fix_boundary": "2026-11-02T20:54:12.852000+01:00",
+      "note": "RTDS silence grace/backoff fix deployment",
+      "groups": {
+        "before": {
+          "disconnect_transitions": 462,
+          "reasons": {
+            "ConnectionClosedError(None, None, None)": 1,
+            "RuntimeError('rtds twap silent 60s')": 461
+          },
+          "last": "2026-11-02T20:54:11.151000+01:00",
+          "sum_disconnect_to_connected_seconds": 644.936,
+          "episodes": [
+            {
+              "start": "2026-11-02T20:26:11.498000+01:00",
+              "connected": "2026-11-02T20:26:12.850000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T20:42:45.201000+01:00",
+              "connected": "2026-11-02T20:42:46.641000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.44,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:42:46.745000+01:00",
+              "connected": "2026-11-02T20:42:48.141000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.396,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:42:48.235000+01:00",
+              "connected": "2026-11-02T20:42:49.674000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.439,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:42:49.772000+01:00",
+              "connected": "2026-11-02T20:42:51.110000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.338,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:42:51.203000+01:00",
+              "connected": "2026-11-02T20:42:52.586000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.383,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:42:52.678000+01:00",
+              "connected": "2026-11-02T20:42:54.122000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.444,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:42:54.225000+01:00",
+              "connected": "2026-11-02T20:42:55.624000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.399,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:42:55.727000+01:00",
+              "connected": "2026-11-02T20:42:57.071000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.344,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:42:57.159000+01:00",
+              "connected": "2026-11-02T20:42:58.584000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.425,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:42:58.677000+01:00",
+              "connected": "2026-11-02T20:43:00.042000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.365,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:00.144000+01:00",
+              "connected": "2026-11-02T20:43:01.561000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.417,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:01.657000+01:00",
+              "connected": "2026-11-02T20:43:02.996000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.339,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:03.091000+01:00",
+              "connected": "2026-11-02T20:43:04.499000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.408,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:04.595000+01:00",
+              "connected": "2026-11-02T20:43:05.999000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.404,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:06.106000+01:00",
+              "connected": "2026-11-02T20:43:07.521000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.415,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:07.617000+01:00",
+              "connected": "2026-11-02T20:43:08.933000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.316,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:09.029000+01:00",
+              "connected": "2026-11-02T20:43:10.424000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.395,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:10.518000+01:00",
+              "connected": "2026-11-02T20:43:11.916000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.398,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:12.006000+01:00",
+              "connected": "2026-11-02T20:43:13.413000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.407,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:13.608000+01:00",
+              "connected": "2026-11-02T20:43:14.997000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.389,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:15.115000+01:00",
+              "connected": "2026-11-02T20:43:16.493000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.378,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:16.590000+01:00",
+              "connected": "2026-11-02T20:43:17.930000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.34,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:18.028000+01:00",
+              "connected": "2026-11-02T20:43:19.365000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.337,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:19.461000+01:00",
+              "connected": "2026-11-02T20:43:20.901000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.44,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:21.033000+01:00",
+              "connected": "2026-11-02T20:43:22.520000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.487,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:22.614000+01:00",
+              "connected": "2026-11-02T20:43:23.970000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.356,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:24.066000+01:00",
+              "connected": "2026-11-02T20:43:25.413000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.347,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:25.503000+01:00",
+              "connected": "2026-11-02T20:43:26.918000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.415,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:27.026000+01:00",
+              "connected": "2026-11-02T20:43:28.411000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.385,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:28.507000+01:00",
+              "connected": "2026-11-02T20:43:29.935000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.428,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:30.026000+01:00",
+              "connected": "2026-11-02T20:43:31.411000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.385,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:31.504000+01:00",
+              "connected": "2026-11-02T20:43:32.865000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.361,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:32.953000+01:00",
+              "connected": "2026-11-02T20:43:34.369000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.416,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:34.459000+01:00",
+              "connected": "2026-11-02T20:43:35.833000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.374,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:35.923000+01:00",
+              "connected": "2026-11-02T20:43:37.274000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.351,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:37.375000+01:00",
+              "connected": "2026-11-02T20:43:38.794000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.419,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:38.897000+01:00",
+              "connected": "2026-11-02T20:43:40.288000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.391,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:40.382000+01:00",
+              "connected": "2026-11-02T20:43:41.780000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.398,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:41.877000+01:00",
+              "connected": "2026-11-02T20:43:43.225000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.348,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:43.320000+01:00",
+              "connected": "2026-11-02T20:43:44.740000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.42,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:44.855000+01:00",
+              "connected": "2026-11-02T20:43:46.173000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.318,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:46.259000+01:00",
+              "connected": "2026-11-02T20:43:47.613000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.354,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:47.708000+01:00",
+              "connected": "2026-11-02T20:43:49.078000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.37,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:49.172000+01:00",
+              "connected": "2026-11-02T20:43:50.497000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.325,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:50.589000+01:00",
+              "connected": "2026-11-02T20:43:51.927000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.338,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:52.028000+01:00",
+              "connected": "2026-11-02T20:43:53.448000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.42,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:53.541000+01:00",
+              "connected": "2026-11-02T20:43:54.872000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.331,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:54.965000+01:00",
+              "connected": "2026-11-02T20:43:56.308000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.343,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:56.405000+01:00",
+              "connected": "2026-11-02T20:43:57.808000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.403,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:57.913000+01:00",
+              "connected": "2026-11-02T20:43:59.318000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.405,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:43:59.414000+01:00",
+              "connected": "2026-11-02T20:44:00.761000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.347,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:00.855000+01:00",
+              "connected": "2026-11-02T20:44:02.284000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.429,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:02.382000+01:00",
+              "connected": "2026-11-02T20:44:03.794000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.412,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:03.886000+01:00",
+              "connected": "2026-11-02T20:44:05.224000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.338,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:05.315000+01:00",
+              "connected": "2026-11-02T20:44:06.704000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.389,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:06.799000+01:00",
+              "connected": "2026-11-02T20:44:08.244000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.445,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:08.339000+01:00",
+              "connected": "2026-11-02T20:44:09.704000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.365,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:09.799000+01:00",
+              "connected": "2026-11-02T20:44:11.149000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.35,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:11.239000+01:00",
+              "connected": "2026-11-02T20:44:12.633000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.394,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:12.727000+01:00",
+              "connected": "2026-11-02T20:44:14.046000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.319,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:14.138000+01:00",
+              "connected": "2026-11-02T20:44:15.518000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.38,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:15.613000+01:00",
+              "connected": "2026-11-02T20:44:16.963000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.35,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:17.056000+01:00",
+              "connected": "2026-11-02T20:44:18.447000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.391,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:18.547000+01:00",
+              "connected": "2026-11-02T20:44:19.864000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.317,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:19.952000+01:00",
+              "connected": "2026-11-02T20:44:21.279000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.327,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:21.373000+01:00",
+              "connected": "2026-11-02T20:44:22.715000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:22.823000+01:00",
+              "connected": "2026-11-02T20:44:24.155000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.332,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:24.245000+01:00",
+              "connected": "2026-11-02T20:44:25.573000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.328,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:25.666000+01:00",
+              "connected": "2026-11-02T20:44:27.097000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.431,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:27.191000+01:00",
+              "connected": "2026-11-02T20:44:28.512000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.321,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:28.607000+01:00",
+              "connected": "2026-11-02T20:44:29.988000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.381,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:30.088000+01:00",
+              "connected": "2026-11-02T20:44:31.492000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.404,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:31.587000+01:00",
+              "connected": "2026-11-02T20:44:32.979000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.392,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:33.089000+01:00",
+              "connected": "2026-11-02T20:44:34.419000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.33,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:34.513000+01:00",
+              "connected": "2026-11-02T20:44:35.916000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.403,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:36.010000+01:00",
+              "connected": "2026-11-02T20:44:37.369000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.359,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:37.458000+01:00",
+              "connected": "2026-11-02T20:44:38.838000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.38,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:38.928000+01:00",
+              "connected": "2026-11-02T20:44:40.307000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.379,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:40.392000+01:00",
+              "connected": "2026-11-02T20:44:41.756000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.364,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:41.852000+01:00",
+              "connected": "2026-11-02T20:44:43.215000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.363,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:43.309000+01:00",
+              "connected": "2026-11-02T20:44:44.659000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.35,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:44.758000+01:00",
+              "connected": "2026-11-02T20:44:46.099000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:46.202000+01:00",
+              "connected": "2026-11-02T20:44:47.571000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.369,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:47.658000+01:00",
+              "connected": "2026-11-02T20:44:49.036000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.378,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:49.129000+01:00",
+              "connected": "2026-11-02T20:44:50.503000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.374,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:50.596000+01:00",
+              "connected": "2026-11-02T20:44:51.951000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.355,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:52.047000+01:00",
+              "connected": "2026-11-02T20:44:53.373000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.326,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:53.464000+01:00",
+              "connected": "2026-11-02T20:44:54.817000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.353,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:54.905000+01:00",
+              "connected": "2026-11-02T20:44:56.302000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.397,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:56.402000+01:00",
+              "connected": "2026-11-02T20:44:57.784000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:57.881000+01:00",
+              "connected": "2026-11-02T20:44:59.235000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.354,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:44:59.328000+01:00",
+              "connected": "2026-11-02T20:45:00.700000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.372,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:00.795000+01:00",
+              "connected": "2026-11-02T20:45:02.198000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.403,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:02.291000+01:00",
+              "connected": "2026-11-02T20:45:03.717000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.426,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:03.835000+01:00",
+              "connected": "2026-11-02T20:45:05.267000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.432,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:05.373000+01:00",
+              "connected": "2026-11-02T20:45:06.765000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.392,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:06.864000+01:00",
+              "connected": "2026-11-02T20:45:08.238000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.374,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:08.347000+01:00",
+              "connected": "2026-11-02T20:45:09.749000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.402,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:09.841000+01:00",
+              "connected": "2026-11-02T20:45:11.216000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:11.312000+01:00",
+              "connected": "2026-11-02T20:45:12.667000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.355,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:12.763000+01:00",
+              "connected": "2026-11-02T20:45:14.149000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.386,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:14.239000+01:00",
+              "connected": "2026-11-02T20:45:15.709000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.47,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:15.817000+01:00",
+              "connected": "2026-11-02T20:45:17.176000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.359,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:17.273000+01:00",
+              "connected": "2026-11-02T20:45:18.673000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.4,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:18.767000+01:00",
+              "connected": "2026-11-02T20:45:20.103000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.336,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:20.196000+01:00",
+              "connected": "2026-11-02T20:45:21.555000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.359,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:21.663000+01:00",
+              "connected": "2026-11-02T20:45:23.069000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.406,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:23.174000+01:00",
+              "connected": "2026-11-02T20:45:24.652000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.478,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:24.747000+01:00",
+              "connected": "2026-11-02T20:45:26.156000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.409,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:26.253000+01:00",
+              "connected": "2026-11-02T20:45:27.609000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.356,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:27.701000+01:00",
+              "connected": "2026-11-02T20:45:29.164000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.463,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:29.274000+01:00",
+              "connected": "2026-11-02T20:45:30.628000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.354,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:30.727000+01:00",
+              "connected": "2026-11-02T20:45:32.145000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.418,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:32.242000+01:00",
+              "connected": "2026-11-02T20:45:33.625000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.383,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:33.717000+01:00",
+              "connected": "2026-11-02T20:45:35.195000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.478,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:35.287000+01:00",
+              "connected": "2026-11-02T20:45:36.676000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.389,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:36.770000+01:00",
+              "connected": "2026-11-02T20:45:38.117000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.347,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:38.215000+01:00",
+              "connected": "2026-11-02T20:45:39.606000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.391,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:39.700000+01:00",
+              "connected": "2026-11-02T20:45:41.042000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:41.140000+01:00",
+              "connected": "2026-11-02T20:45:42.532000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.392,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:42.641000+01:00",
+              "connected": "2026-11-02T20:45:44.032000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.391,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:44.129000+01:00",
+              "connected": "2026-11-02T20:45:45.519000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.39,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:45.618000+01:00",
+              "connected": "2026-11-02T20:45:46.989000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.371,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:47.101000+01:00",
+              "connected": "2026-11-02T20:45:48.462000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.361,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:48.554000+01:00",
+              "connected": "2026-11-02T20:45:49.917000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.363,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:50.017000+01:00",
+              "connected": "2026-11-02T20:45:51.416000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.399,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:51.509000+01:00",
+              "connected": "2026-11-02T20:45:52.914000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.405,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:53.011000+01:00",
+              "connected": "2026-11-02T20:45:54.339000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.328,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:54.430000+01:00",
+              "connected": "2026-11-02T20:45:55.825000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.395,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:55.927000+01:00",
+              "connected": "2026-11-02T20:45:57.303000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.376,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:57.409000+01:00",
+              "connected": "2026-11-02T20:45:58.788000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.379,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:45:58.879000+01:00",
+              "connected": "2026-11-02T20:46:00.263000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.384,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:00.363000+01:00",
+              "connected": "2026-11-02T20:46:01.765000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.402,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:01.886000+01:00",
+              "connected": "2026-11-02T20:46:03.263000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.377,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:03.353000+01:00",
+              "connected": "2026-11-02T20:46:04.751000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.398,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:04.846000+01:00",
+              "connected": "2026-11-02T20:46:06.306000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.46,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:06.409000+01:00",
+              "connected": "2026-11-02T20:46:07.792000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.383,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:07.891000+01:00",
+              "connected": "2026-11-02T20:46:09.288000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.397,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:09.383000+01:00",
+              "connected": "2026-11-02T20:46:10.760000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.377,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:10.852000+01:00",
+              "connected": "2026-11-02T20:46:12.204000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:12.308000+01:00",
+              "connected": "2026-11-02T20:46:13.705000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.397,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:13.802000+01:00",
+              "connected": "2026-11-02T20:46:15.205000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.403,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:15.302000+01:00",
+              "connected": "2026-11-02T20:46:16.648000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.346,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:16.752000+01:00",
+              "connected": "2026-11-02T20:46:18.124000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.372,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:18.214000+01:00",
+              "connected": "2026-11-02T20:46:19.609000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.395,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:19.714000+01:00",
+              "connected": "2026-11-02T20:46:21.110000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.396,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:21.217000+01:00",
+              "connected": "2026-11-02T20:46:22.571000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.354,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:22.665000+01:00",
+              "connected": "2026-11-02T20:46:24.101000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.436,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:24.202000+01:00",
+              "connected": "2026-11-02T20:46:25.534000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.332,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:25.626000+01:00",
+              "connected": "2026-11-02T20:46:26.949000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.323,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:27.042000+01:00",
+              "connected": "2026-11-02T20:46:28.384000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:28.481000+01:00",
+              "connected": "2026-11-02T20:46:29.856000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:29.952000+01:00",
+              "connected": "2026-11-02T20:46:31.329000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.377,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:31.432000+01:00",
+              "connected": "2026-11-02T20:46:32.792000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.36,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:32.884000+01:00",
+              "connected": "2026-11-02T20:46:34.242000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.358,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:34.340000+01:00",
+              "connected": "2026-11-02T20:46:35.703000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.363,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:35.806000+01:00",
+              "connected": "2026-11-02T20:46:37.145000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.339,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:37.239000+01:00",
+              "connected": "2026-11-02T20:46:38.651000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.412,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:38.749000+01:00",
+              "connected": "2026-11-02T20:46:40.120000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.371,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:40.217000+01:00",
+              "connected": "2026-11-02T20:46:41.559000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:41.653000+01:00",
+              "connected": "2026-11-02T20:46:43.052000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.399,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:43.147000+01:00",
+              "connected": "2026-11-02T20:46:44.502000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.355,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:44.602000+01:00",
+              "connected": "2026-11-02T20:46:46.001000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.399,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:46.096000+01:00",
+              "connected": "2026-11-02T20:46:47.435000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.339,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:47.539000+01:00",
+              "connected": "2026-11-02T20:46:48.982000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.443,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:49.084000+01:00",
+              "connected": "2026-11-02T20:46:50.425000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:50.518000+01:00",
+              "connected": "2026-11-02T20:46:51.844000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.326,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:51.933000+01:00",
+              "connected": "2026-11-02T20:46:53.285000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:53.379000+01:00",
+              "connected": "2026-11-02T20:46:54.730000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.351,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:54.836000+01:00",
+              "connected": "2026-11-02T20:46:56.218000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:56.312000+01:00",
+              "connected": "2026-11-02T20:46:57.653000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:57.755000+01:00",
+              "connected": "2026-11-02T20:46:59.101000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.346,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:46:59.202000+01:00",
+              "connected": "2026-11-02T20:47:00.554000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:00.653000+01:00",
+              "connected": "2026-11-02T20:47:02.032000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.379,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:02.123000+01:00",
+              "connected": "2026-11-02T20:47:03.501000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.378,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:03.594000+01:00",
+              "connected": "2026-11-02T20:47:04.986000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.392,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:05.088000+01:00",
+              "connected": "2026-11-02T20:47:06.487000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.399,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:06.592000+01:00",
+              "connected": "2026-11-02T20:47:07.986000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.394,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:08.080000+01:00",
+              "connected": "2026-11-02T20:47:09.421000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:09.513000+01:00",
+              "connected": "2026-11-02T20:47:10.884000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.371,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:10.981000+01:00",
+              "connected": "2026-11-02T20:47:12.414000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.433,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:12.514000+01:00",
+              "connected": "2026-11-02T20:47:13.896000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:13.997000+01:00",
+              "connected": "2026-11-02T20:47:15.363000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.366,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:15.457000+01:00",
+              "connected": "2026-11-02T20:47:16.837000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.38,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:16.934000+01:00",
+              "connected": "2026-11-02T20:47:18.357000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.423,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:18.466000+01:00",
+              "connected": "2026-11-02T20:47:19.801000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.335,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:19.894000+01:00",
+              "connected": "2026-11-02T20:47:21.269000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:21.359000+01:00",
+              "connected": "2026-11-02T20:47:22.728000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.369,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:22.824000+01:00",
+              "connected": "2026-11-02T20:47:24.159000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.335,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:24.250000+01:00",
+              "connected": "2026-11-02T20:47:25.600000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.35,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:25.694000+01:00",
+              "connected": "2026-11-02T20:47:27.107000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.413,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:27.201000+01:00",
+              "connected": "2026-11-02T20:47:28.586000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.385,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:28.687000+01:00",
+              "connected": "2026-11-02T20:47:30.039000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:30.134000+01:00",
+              "connected": "2026-11-02T20:47:31.517000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.383,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:31.609000+01:00",
+              "connected": "2026-11-02T20:47:32.949000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.34,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:33.042000+01:00",
+              "connected": "2026-11-02T20:47:34.407000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.365,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:34.498000+01:00",
+              "connected": "2026-11-02T20:47:35.898000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.4,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:35.992000+01:00",
+              "connected": "2026-11-02T20:47:37.352000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.36,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:37.442000+01:00",
+              "connected": "2026-11-02T20:47:38.808000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.366,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:38.899000+01:00",
+              "connected": "2026-11-02T20:47:40.252000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.353,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:40.346000+01:00",
+              "connected": "2026-11-02T20:47:41.813000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.467,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:41.907000+01:00",
+              "connected": "2026-11-02T20:47:43.329000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.422,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:43.423000+01:00",
+              "connected": "2026-11-02T20:47:44.790000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.367,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:44.884000+01:00",
+              "connected": "2026-11-02T20:47:46.251000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.367,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:46.348000+01:00",
+              "connected": "2026-11-02T20:47:47.685000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.337,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:47.778000+01:00",
+              "connected": "2026-11-02T20:47:49.138000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.36,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:49.238000+01:00",
+              "connected": "2026-11-02T20:47:50.579000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:50.677000+01:00",
+              "connected": "2026-11-02T20:47:52.011000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.334,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:52.104000+01:00",
+              "connected": "2026-11-02T20:47:53.445000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:53.540000+01:00",
+              "connected": "2026-11-02T20:47:54.870000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.33,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:54.959000+01:00",
+              "connected": "2026-11-02T20:47:56.282000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.323,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:56.374000+01:00",
+              "connected": "2026-11-02T20:47:57.749000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:57.872000+01:00",
+              "connected": "2026-11-02T20:47:59.198000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.326,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:47:59.287000+01:00",
+              "connected": "2026-11-02T20:48:00.654000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.367,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:00.742000+01:00",
+              "connected": "2026-11-02T20:48:02.059000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.317,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:02.151000+01:00",
+              "connected": "2026-11-02T20:48:03.524000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.373,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:03.617000+01:00",
+              "connected": "2026-11-02T20:48:04.967000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.35,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:05.060000+01:00",
+              "connected": "2026-11-02T20:48:06.438000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.378,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:06.538000+01:00",
+              "connected": "2026-11-02T20:48:07.860000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.322,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:07.951000+01:00",
+              "connected": "2026-11-02T20:48:09.334000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.383,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:09.431000+01:00",
+              "connected": "2026-11-02T20:48:10.771000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.34,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:10.868000+01:00",
+              "connected": "2026-11-02T20:48:12.185000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.317,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:12.289000+01:00",
+              "connected": "2026-11-02T20:48:13.647000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.358,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:13.742000+01:00",
+              "connected": "2026-11-02T20:48:15.097000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.355,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:15.209000+01:00",
+              "connected": "2026-11-02T20:48:16.556000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.347,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:16.656000+01:00",
+              "connected": "2026-11-02T20:48:17.993000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.337,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:18.094000+01:00",
+              "connected": "2026-11-02T20:48:19.488000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.394,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:19.580000+01:00",
+              "connected": "2026-11-02T20:48:20.975000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.395,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:21.077000+01:00",
+              "connected": "2026-11-02T20:48:22.444000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.367,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:22.536000+01:00",
+              "connected": "2026-11-02T20:48:23.861000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.325,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:23.951000+01:00",
+              "connected": "2026-11-02T20:48:25.326000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:25.421000+01:00",
+              "connected": "2026-11-02T20:48:26.795000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.374,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:26.889000+01:00",
+              "connected": "2026-11-02T20:48:28.256000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.367,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:28.347000+01:00",
+              "connected": "2026-11-02T20:48:29.683000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.336,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:29.771000+01:00",
+              "connected": "2026-11-02T20:48:31.122000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.351,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:31.218000+01:00",
+              "connected": "2026-11-02T20:48:32.573000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.355,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:32.674000+01:00",
+              "connected": "2026-11-02T20:48:34.021000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.347,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:34.112000+01:00",
+              "connected": "2026-11-02T20:48:35.445000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.333,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:35.537000+01:00",
+              "connected": "2026-11-02T20:48:36.936000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.399,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:37.035000+01:00",
+              "connected": "2026-11-02T20:48:38.395000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.36,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:38.497000+01:00",
+              "connected": "2026-11-02T20:48:39.850000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.353,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:39.950000+01:00",
+              "connected": "2026-11-02T20:48:41.286000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.336,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:41.382000+01:00",
+              "connected": "2026-11-02T20:48:42.777000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.395,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:42.876000+01:00",
+              "connected": "2026-11-02T20:48:44.254000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.378,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:44.349000+01:00",
+              "connected": "2026-11-02T20:48:45.730000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.381,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:45.826000+01:00",
+              "connected": "2026-11-02T20:48:47.179000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.353,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:47.265000+01:00",
+              "connected": "2026-11-02T20:48:48.592000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.327,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:48.681000+01:00",
+              "connected": "2026-11-02T20:48:50.063000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:50.155000+01:00",
+              "connected": "2026-11-02T20:48:51.561000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.406,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:51.661000+01:00",
+              "connected": "2026-11-02T20:48:53.017000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.356,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:53.111000+01:00",
+              "connected": "2026-11-02T20:48:54.456000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.345,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:54.550000+01:00",
+              "connected": "2026-11-02T20:48:55.897000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.347,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:55.998000+01:00",
+              "connected": "2026-11-02T20:48:57.368000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.37,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:57.461000+01:00",
+              "connected": "2026-11-02T20:48:58.823000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.362,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:48:58.912000+01:00",
+              "connected": "2026-11-02T20:49:00.242000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.33,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:00.336000+01:00",
+              "connected": "2026-11-02T20:49:01.663000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.327,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:01.758000+01:00",
+              "connected": "2026-11-02T20:49:03.130000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.372,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:03.228000+01:00",
+              "connected": "2026-11-02T20:49:04.575000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.347,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:04.674000+01:00",
+              "connected": "2026-11-02T20:49:06.023000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.349,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:06.117000+01:00",
+              "connected": "2026-11-02T20:49:07.489000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.372,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:07.583000+01:00",
+              "connected": "2026-11-02T20:49:08.916000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.333,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:09.012000+01:00",
+              "connected": "2026-11-02T20:49:10.347000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.335,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:10.439000+01:00",
+              "connected": "2026-11-02T20:49:11.772000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.333,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:11.863000+01:00",
+              "connected": "2026-11-02T20:49:13.204000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:13.294000+01:00",
+              "connected": "2026-11-02T20:49:14.660000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.366,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:14.751000+01:00",
+              "connected": "2026-11-02T20:49:16.123000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.372,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:16.225000+01:00",
+              "connected": "2026-11-02T20:49:17.566000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:17.658000+01:00",
+              "connected": "2026-11-02T20:49:19.023000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.365,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:19.114000+01:00",
+              "connected": "2026-11-02T20:49:20.468000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.354,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:20.555000+01:00",
+              "connected": "2026-11-02T20:49:21.940000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.385,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:22.034000+01:00",
+              "connected": "2026-11-02T20:49:23.392000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.358,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:23.492000+01:00",
+              "connected": "2026-11-02T20:49:24.835000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.343,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:24.935000+01:00",
+              "connected": "2026-11-02T20:49:26.265000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.33,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:26.356000+01:00",
+              "connected": "2026-11-02T20:49:27.741000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.385,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:27.838000+01:00",
+              "connected": "2026-11-02T20:49:29.208000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.37,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:29.301000+01:00",
+              "connected": "2026-11-02T20:49:30.671000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.37,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:30.759000+01:00",
+              "connected": "2026-11-02T20:49:32.107000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.348,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:32.193000+01:00",
+              "connected": "2026-11-02T20:49:33.533000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.34,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:33.627000+01:00",
+              "connected": "2026-11-02T20:49:34.990000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.363,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:35.077000+01:00",
+              "connected": "2026-11-02T20:49:36.430000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.353,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:36.535000+01:00",
+              "connected": "2026-11-02T20:49:37.872000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.337,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:37.972000+01:00",
+              "connected": "2026-11-02T20:49:39.355000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.383,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:39.445000+01:00",
+              "connected": "2026-11-02T20:49:40.784000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.339,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:40.893000+01:00",
+              "connected": "2026-11-02T20:49:42.275000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:42.379000+01:00",
+              "connected": "2026-11-02T20:49:43.761000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:43.856000+01:00",
+              "connected": "2026-11-02T20:49:45.197000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:45.295000+01:00",
+              "connected": "2026-11-02T20:49:46.645000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.35,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:46.735000+01:00",
+              "connected": "2026-11-02T20:49:48.133000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.398,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:48.228000+01:00",
+              "connected": "2026-11-02T20:49:49.569000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:49.665000+01:00",
+              "connected": "2026-11-02T20:49:51.006000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:51.117000+01:00",
+              "connected": "2026-11-02T20:49:52.509000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.392,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:52.603000+01:00",
+              "connected": "2026-11-02T20:49:53.923000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.32,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:54.011000+01:00",
+              "connected": "2026-11-02T20:49:55.331000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.32,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:55.425000+01:00",
+              "connected": "2026-11-02T20:49:56.754000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.329,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:56.845000+01:00",
+              "connected": "2026-11-02T20:49:58.238000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.393,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:58.348000+01:00",
+              "connected": "2026-11-02T20:49:59.723000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:49:59.821000+01:00",
+              "connected": "2026-11-02T20:50:01.226000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.405,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:01.324000+01:00",
+              "connected": "2026-11-02T20:50:02.663000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.339,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:02.766000+01:00",
+              "connected": "2026-11-02T20:50:04.138000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.372,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:04.227000+01:00",
+              "connected": "2026-11-02T20:50:05.564000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.337,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:05.657000+01:00",
+              "connected": "2026-11-02T20:50:06.999000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:07.103000+01:00",
+              "connected": "2026-11-02T20:50:08.540000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.437,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:08.649000+01:00",
+              "connected": "2026-11-02T20:50:10.022000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.373,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:10.127000+01:00",
+              "connected": "2026-11-02T20:50:11.517000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.39,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:11.616000+01:00",
+              "connected": "2026-11-02T20:50:12.972000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.356,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:13.076000+01:00",
+              "connected": "2026-11-02T20:50:14.480000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.404,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:14.576000+01:00",
+              "connected": "2026-11-02T20:50:15.952000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.376,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:16.059000+01:00",
+              "connected": "2026-11-02T20:50:17.420000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.361,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:17.509000+01:00",
+              "connected": "2026-11-02T20:50:18.888000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.379,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:18.986000+01:00",
+              "connected": "2026-11-02T20:50:20.381000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.395,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:20.479000+01:00",
+              "connected": "2026-11-02T20:50:21.866000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.387,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:21.960000+01:00",
+              "connected": "2026-11-02T20:50:23.368000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.408,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:23.466000+01:00",
+              "connected": "2026-11-02T20:50:24.898000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.432,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:24.995000+01:00",
+              "connected": "2026-11-02T20:50:26.338000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.343,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:26.433000+01:00",
+              "connected": "2026-11-02T20:50:27.815000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:27.910000+01:00",
+              "connected": "2026-11-02T20:50:29.297000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.387,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:29.408000+01:00",
+              "connected": "2026-11-02T20:50:30.774000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.366,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:30.862000+01:00",
+              "connected": "2026-11-02T20:50:32.198000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.336,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:32.290000+01:00",
+              "connected": "2026-11-02T20:50:33.750000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.46,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:33.862000+01:00",
+              "connected": "2026-11-02T20:50:35.257000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.395,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:35.351000+01:00",
+              "connected": "2026-11-02T20:50:36.700000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.349,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:36.797000+01:00",
+              "connected": "2026-11-02T20:50:38.168000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.371,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:38.256000+01:00",
+              "connected": "2026-11-02T20:50:39.626000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.37,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:39.727000+01:00",
+              "connected": "2026-11-02T20:50:41.058000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.331,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:41.146000+01:00",
+              "connected": "2026-11-02T20:50:42.520000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.374,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:42.610000+01:00",
+              "connected": "2026-11-02T20:50:43.953000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.343,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:44.049000+01:00",
+              "connected": "2026-11-02T20:50:45.385000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.336,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:45.477000+01:00",
+              "connected": "2026-11-02T20:50:46.893000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.416,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:47.002000+01:00",
+              "connected": "2026-11-02T20:50:48.347000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.345,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:48.447000+01:00",
+              "connected": "2026-11-02T20:50:49.790000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.343,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:49.887000+01:00",
+              "connected": "2026-11-02T20:50:51.298000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.411,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:51.415000+01:00",
+              "connected": "2026-11-02T20:50:52.766000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.351,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:52.863000+01:00",
+              "connected": "2026-11-02T20:50:54.199000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.336,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:54.289000+01:00",
+              "connected": "2026-11-02T20:50:55.644000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.355,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:55.741000+01:00",
+              "connected": "2026-11-02T20:50:57.130000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.389,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:57.224000+01:00",
+              "connected": "2026-11-02T20:50:58.553000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.329,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:50:58.644000+01:00",
+              "connected": "2026-11-02T20:51:00.009000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.365,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:00.113000+01:00",
+              "connected": "2026-11-02T20:51:01.457000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.344,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:01.554000+01:00",
+              "connected": "2026-11-02T20:51:02.918000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.364,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:03.013000+01:00",
+              "connected": "2026-11-02T20:51:04.363000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.35,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:04.465000+01:00",
+              "connected": "2026-11-02T20:51:05.846000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.381,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:05.934000+01:00",
+              "connected": "2026-11-02T20:51:07.308000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.374,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:07.410000+01:00",
+              "connected": "2026-11-02T20:51:08.787000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.377,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:08.883000+01:00",
+              "connected": "2026-11-02T20:51:10.269000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.386,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:10.366000+01:00",
+              "connected": "2026-11-02T20:51:11.730000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.364,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:11.829000+01:00",
+              "connected": "2026-11-02T20:51:13.181000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:13.276000+01:00",
+              "connected": "2026-11-02T20:51:14.717000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.441,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:14.819000+01:00",
+              "connected": "2026-11-02T20:51:16.187000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.368,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:16.282000+01:00",
+              "connected": "2026-11-02T20:51:17.653000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.371,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:17.743000+01:00",
+              "connected": "2026-11-02T20:51:19.119000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.376,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:19.221000+01:00",
+              "connected": "2026-11-02T20:51:20.554000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.333,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:20.643000+01:00",
+              "connected": "2026-11-02T20:51:22.075000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.432,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:22.178000+01:00",
+              "connected": "2026-11-02T20:51:23.556000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.378,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:23.649000+01:00",
+              "connected": "2026-11-02T20:51:25.017000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.368,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:25.117000+01:00",
+              "connected": "2026-11-02T20:51:26.493000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.376,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:26.584000+01:00",
+              "connected": "2026-11-02T20:51:27.931000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.347,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:28.029000+01:00",
+              "connected": "2026-11-02T20:51:29.375000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.346,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:29.505000+01:00",
+              "connected": "2026-11-02T20:51:30.889000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.384,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:30.985000+01:00",
+              "connected": "2026-11-02T20:51:32.316000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.331,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:32.409000+01:00",
+              "connected": "2026-11-02T20:51:33.816000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.407,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:33.915000+01:00",
+              "connected": "2026-11-02T20:51:35.247000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.332,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:35.339000+01:00",
+              "connected": "2026-11-02T20:51:36.741000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.402,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:36.839000+01:00",
+              "connected": "2026-11-02T20:51:38.219000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.38,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:38.328000+01:00",
+              "connected": "2026-11-02T20:51:39.658000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.33,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:39.752000+01:00",
+              "connected": "2026-11-02T20:51:41.072000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.32,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:41.159000+01:00",
+              "connected": "2026-11-02T20:51:42.574000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.415,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:42.684000+01:00",
+              "connected": "2026-11-02T20:51:44.058000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.374,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:44.161000+01:00",
+              "connected": "2026-11-02T20:51:45.488000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.327,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:45.576000+01:00",
+              "connected": "2026-11-02T20:51:46.962000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.386,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:47.076000+01:00",
+              "connected": "2026-11-02T20:51:48.464000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.388,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:48.560000+01:00",
+              "connected": "2026-11-02T20:51:49.940000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.38,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:50.034000+01:00",
+              "connected": "2026-11-02T20:51:51.414000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.38,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:51.503000+01:00",
+              "connected": "2026-11-02T20:51:52.823000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.32,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:52.913000+01:00",
+              "connected": "2026-11-02T20:51:54.296000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.383,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:54.418000+01:00",
+              "connected": "2026-11-02T20:51:55.793000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:55.890000+01:00",
+              "connected": "2026-11-02T20:51:57.243000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.353,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:57.337000+01:00",
+              "connected": "2026-11-02T20:51:58.662000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.325,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:51:58.755000+01:00",
+              "connected": "2026-11-02T20:52:00.137000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:00.237000+01:00",
+              "connected": "2026-11-02T20:52:01.649000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.412,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:01.750000+01:00",
+              "connected": "2026-11-02T20:52:03.076000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.326,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:03.175000+01:00",
+              "connected": "2026-11-02T20:52:04.517000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:04.613000+01:00",
+              "connected": "2026-11-02T20:52:05.983000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.37,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:06.076000+01:00",
+              "connected": "2026-11-02T20:52:07.405000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.329,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:07.497000+01:00",
+              "connected": "2026-11-02T20:52:08.849000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:08.946000+01:00",
+              "connected": "2026-11-02T20:52:10.332000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.386,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:10.421000+01:00",
+              "connected": "2026-11-02T20:52:11.824000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.403,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:11.920000+01:00",
+              "connected": "2026-11-02T20:52:13.328000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.408,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:13.423000+01:00",
+              "connected": "2026-11-02T20:52:14.760000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.337,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:14.856000+01:00",
+              "connected": "2026-11-02T20:52:16.198000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:16.294000+01:00",
+              "connected": "2026-11-02T20:52:17.653000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.359,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:17.747000+01:00",
+              "connected": "2026-11-02T20:52:19.083000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.336,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:19.175000+01:00",
+              "connected": "2026-11-02T20:52:20.570000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.395,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:20.665000+01:00",
+              "connected": "2026-11-02T20:52:22.030000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.365,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:22.121000+01:00",
+              "connected": "2026-11-02T20:52:23.481000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.36,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:23.566000+01:00",
+              "connected": "2026-11-02T20:52:24.926000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.36,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:25.019000+01:00",
+              "connected": "2026-11-02T20:52:38.360000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 13.341,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:38.458000+01:00",
+              "connected": "2026-11-02T20:52:39.794000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.336,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:39.885000+01:00",
+              "connected": "2026-11-02T20:52:41.209000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.324,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:41.300000+01:00",
+              "connected": "2026-11-02T20:52:42.653000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.353,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:42.749000+01:00",
+              "connected": "2026-11-02T20:52:44.073000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.324,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:44.163000+01:00",
+              "connected": "2026-11-02T20:52:45.516000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.353,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:45.629000+01:00",
+              "connected": "2026-11-02T20:52:46.992000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.363,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:47.083000+01:00",
+              "connected": "2026-11-02T20:52:48.475000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.392,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:48.575000+01:00",
+              "connected": "2026-11-02T20:52:49.979000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.404,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:50.071000+01:00",
+              "connected": "2026-11-02T20:52:51.410000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.339,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:51.501000+01:00",
+              "connected": "2026-11-02T20:52:52.843000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:52.944000+01:00",
+              "connected": "2026-11-02T20:52:54.321000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.377,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:54.418000+01:00",
+              "connected": "2026-11-02T20:52:55.760000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:55.855000+01:00",
+              "connected": "2026-11-02T20:52:57.222000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.367,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:57.328000+01:00",
+              "connected": "2026-11-02T20:52:58.657000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.329,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:52:58.752000+01:00",
+              "connected": "2026-11-02T20:53:00.084000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.332,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:00.181000+01:00",
+              "connected": "2026-11-02T20:53:01.533000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:01.631000+01:00",
+              "connected": "2026-11-02T20:53:02.975000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.344,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:03.068000+01:00",
+              "connected": "2026-11-02T20:53:04.420000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:04.514000+01:00",
+              "connected": "2026-11-02T20:53:05.869000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.355,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:05.966000+01:00",
+              "connected": "2026-11-02T20:53:07.294000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.328,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:07.387000+01:00",
+              "connected": "2026-11-02T20:53:08.748000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.361,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:08.838000+01:00",
+              "connected": "2026-11-02T20:53:10.180000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.342,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:10.278000+01:00",
+              "connected": "2026-11-02T20:53:11.632000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.354,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:11.737000+01:00",
+              "connected": "2026-11-02T20:53:13.073000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.336,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:13.173000+01:00",
+              "connected": "2026-11-02T20:53:14.522000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.349,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:14.619000+01:00",
+              "connected": "2026-11-02T20:53:15.971000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:16.066000+01:00",
+              "connected": "2026-11-02T20:53:17.390000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.324,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:17.481000+01:00",
+              "connected": "2026-11-02T20:53:18.821000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.34,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:18.922000+01:00",
+              "connected": "2026-11-02T20:53:20.268000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.346,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:20.360000+01:00",
+              "connected": "2026-11-02T20:53:21.725000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.365,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:21.823000+01:00",
+              "connected": "2026-11-02T20:53:23.152000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.329,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:23.251000+01:00",
+              "connected": "2026-11-02T20:53:24.597000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.346,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:24.695000+01:00",
+              "connected": "2026-11-02T20:53:26.032000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.337,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:26.131000+01:00",
+              "connected": "2026-11-02T20:53:27.471000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.34,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:27.565000+01:00",
+              "connected": "2026-11-02T20:53:28.879000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.314,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:28.977000+01:00",
+              "connected": "2026-11-02T20:53:30.312000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.335,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:30.412000+01:00",
+              "connected": "2026-11-02T20:53:31.742000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.33,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:31.836000+01:00",
+              "connected": "2026-11-02T20:53:33.179000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.343,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:33.271000+01:00",
+              "connected": "2026-11-02T20:53:34.648000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.377,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:34.742000+01:00",
+              "connected": "2026-11-02T20:53:36.133000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.391,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:36.240000+01:00",
+              "connected": "2026-11-02T20:53:37.631000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.391,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:37.727000+01:00",
+              "connected": "2026-11-02T20:53:39.083000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.356,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:39.173000+01:00",
+              "connected": "2026-11-02T20:53:40.541000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.368,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:40.638000+01:00",
+              "connected": "2026-11-02T20:53:41.963000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.325,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:42.056000+01:00",
+              "connected": "2026-11-02T20:53:43.444000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.388,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:43.534000+01:00",
+              "connected": "2026-11-02T20:53:44.842000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.308,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:44.930000+01:00",
+              "connected": "2026-11-02T20:53:46.309000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.379,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:46.419000+01:00",
+              "connected": "2026-11-02T20:53:47.771000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.352,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:47.868000+01:00",
+              "connected": "2026-11-02T20:53:49.199000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.331,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:49.337000+01:00",
+              "connected": "2026-11-02T20:53:50.733000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.396,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:50.833000+01:00",
+              "connected": "2026-11-02T20:53:52.170000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.337,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:52.272000+01:00",
+              "connected": "2026-11-02T20:53:53.605000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.333,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:53.697000+01:00",
+              "connected": "2026-11-02T20:53:55.069000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.372,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:55.159000+01:00",
+              "connected": "2026-11-02T20:53:56.481000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.322,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:56.571000+01:00",
+              "connected": "2026-11-02T20:53:57.892000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.321,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:57.986000+01:00",
+              "connected": "2026-11-02T20:53:59.318000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.332,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:53:59.411000+01:00",
+              "connected": "2026-11-02T20:54:00.760000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.349,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:54:00.862000+01:00",
+              "connected": "2026-11-02T20:54:02.245000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.383,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:54:02.355000+01:00",
+              "connected": "2026-11-02T20:54:03.766000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.411,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:54:03.859000+01:00",
+              "connected": "2026-11-02T20:54:05.240000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.381,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:54:05.331000+01:00",
+              "connected": "2026-11-02T20:54:06.712000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.381,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:54:06.800000+01:00",
+              "connected": "2026-11-02T20:54:08.185000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.385,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:54:08.279000+01:00",
+              "connected": "2026-11-02T20:54:09.632000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.353,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:54:09.725000+01:00",
+              "connected": "2026-11-02T20:54:11.052000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.327,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            },
+            {
+              "start": "2026-11-02T20:54:11.151000+01:00",
+              "connected": "2026-11-02T20:54:13.368000+01:00",
+              "subscribing": "2026-11-02T20:54:13.243000+01:00",
+              "seconds_to_connected": 2.217,
+              "detail": "RuntimeError('rtds twap silent 60s')"
+            }
+          ]
+        },
+        "after": {
+          "disconnect_transitions": 5,
+          "reasons": {
+            "ConnectionClosedError(None, None, None)": 3,
+            "RuntimeError('rtds connected but no fresh twap for 20s')": 2
+          },
+          "last": "2026-11-02T22:54:55.840000+01:00",
+          "sum_disconnect_to_connected_seconds": 7.637,
+          "episodes": [
+            {
+              "start": "2026-11-02T21:26:50.684000+01:00",
+              "connected": "2026-11-02T21:26:52.202000+01:00",
+              "subscribing": "2026-11-02T21:26:52.077000+01:00",
+              "seconds_to_connected": 1.518,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T21:52:50.977000+01:00",
+              "connected": "2026-11-02T21:52:52.457000+01:00",
+              "subscribing": "2026-11-02T21:52:52.342000+01:00",
+              "seconds_to_connected": 1.48,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T22:09:04.282000+01:00",
+              "connected": "2026-11-02T22:09:05.765000+01:00",
+              "subscribing": "2026-11-02T22:09:05.644000+01:00",
+              "seconds_to_connected": 1.483,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T22:26:46.616000+01:00",
+              "connected": "2026-11-02T22:26:48.265000+01:00",
+              "subscribing": "2026-11-02T22:26:48.145000+01:00",
+              "seconds_to_connected": 1.649,
+              "detail": "RuntimeError('rtds connected but no fresh twap for 20s')"
+            },
+            {
+              "start": "2026-11-02T22:54:55.840000+01:00",
+              "connected": "2026-11-02T22:54:57.347000+01:00",
+              "subscribing": "2026-11-02T22:54:57.233000+01:00",
+              "seconds_to_connected": 1.507,
+              "detail": "RuntimeError('rtds connected but no fresh twap for 20s')"
+            }
+          ]
+        }
+      }
+    },
+    "clob": {
+      "fix_boundary": "2026-11-02T20:22:16.151000+01:00",
+      "note": "CLOB/BN shared feed infrastructure fix deployed 20:17:39; re-deployed 20:22:16. BN latest 21:39 instrumentation is not a transport fix.",
+      "groups": {
+        "before": {
+          "disconnect_transitions": 39,
+          "reasons": {
+            "RuntimeError('book checksum drift -> resync')": 29,
+            "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)": 8,
+            "ConnectionClosedError(None, None, None)": 2
+          },
+          "last": "2026-11-02T20:13:36.782000+01:00",
+          "sum_disconnect_to_connected_seconds": 57.19,
+          "episodes": [
+            {
+              "start": "2026-11-02T17:55:42.749000+01:00",
+              "connected": "2026-11-02T17:55:44.126000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.377,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T17:55:48.603000+01:00",
+              "connected": "2026-11-02T17:55:49.969000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.366,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T17:59:48.880000+01:00",
+              "connected": "2026-11-02T17:59:50.239000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.359,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:05.784000+01:00",
+              "connected": "2026-11-02T18:00:07.155000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.371,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:12.004000+01:00",
+              "connected": "2026-11-02T18:00:13.367000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.363,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:18.186000+01:00",
+              "connected": "2026-11-02T18:00:19.553000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.367,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:24.474000+01:00",
+              "connected": "2026-11-02T18:00:25.856000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:34.196000+01:00",
+              "connected": "2026-11-02T18:00:35.595000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.399,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:36.865000+01:00",
+              "connected": "2026-11-02T18:00:38.231000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.366,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:39.471000+01:00",
+              "connected": "2026-11-02T18:00:40.855000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.384,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:42.108000+01:00",
+              "connected": "2026-11-02T18:00:43.468000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.36,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:44.711000+01:00",
+              "connected": "2026-11-02T18:00:46.137000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.426,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:47.392000+01:00",
+              "connected": "2026-11-02T18:00:48.756000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.364,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:50.010000+01:00",
+              "connected": "2026-11-02T18:00:51.373000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.363,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:52.628000+01:00",
+              "connected": "2026-11-02T18:00:54.003000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:55.265000+01:00",
+              "connected": "2026-11-02T18:00:56.637000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.372,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:00:57.886000+01:00",
+              "connected": "2026-11-02T18:00:59.248000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.362,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:00.502000+01:00",
+              "connected": "2026-11-02T18:01:01.876000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.374,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:03.122000+01:00",
+              "connected": "2026-11-02T18:01:04.501000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.379,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:05.743000+01:00",
+              "connected": "2026-11-02T18:01:07.091000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.348,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:08.328000+01:00",
+              "connected": "2026-11-02T18:01:09.707000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.379,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:10.955000+01:00",
+              "connected": "2026-11-02T18:01:12.319000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.364,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:13.604000+01:00",
+              "connected": "2026-11-02T18:01:14.965000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.361,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:16.241000+01:00",
+              "connected": "2026-11-02T18:01:17.596000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.355,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:18.838000+01:00",
+              "connected": "2026-11-02T18:01:20.195000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.357,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:21.450000+01:00",
+              "connected": "2026-11-02T18:01:22.840000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.39,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:24.090000+01:00",
+              "connected": "2026-11-02T18:01:25.472000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.382,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:26.731000+01:00",
+              "connected": "2026-11-02T18:01:28.098000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.367,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:01:29.350000+01:00",
+              "connected": "2026-11-02T18:01:34.431000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 5.081,
+              "detail": "RuntimeError('book checksum drift -> resync')"
+            },
+            {
+              "start": "2026-11-02T18:02:42.350000+01:00",
+              "connected": "2026-11-02T18:02:43.725000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            },
+            {
+              "start": "2026-11-02T18:04:13.558000+01:00",
+              "connected": "2026-11-02T18:04:14.932000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.374,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            },
+            {
+              "start": "2026-11-02T18:13:22.444000+01:00",
+              "connected": "2026-11-02T18:13:23.821000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.377,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T19:17:33.706000+01:00",
+              "connected": "2026-11-02T19:17:35.076000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.37,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            },
+            {
+              "start": "2026-11-02T19:34:24.045000+01:00",
+              "connected": "2026-11-02T19:34:25.424000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.379,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T19:45:54.795000+01:00",
+              "connected": "2026-11-02T19:45:56.170000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.375,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            },
+            {
+              "start": "2026-11-02T19:52:45.042000+01:00",
+              "connected": "2026-11-02T19:52:46.410000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.368,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            },
+            {
+              "start": "2026-11-02T19:53:45.924000+01:00",
+              "connected": "2026-11-02T19:53:47.273000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.349,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            },
+            {
+              "start": "2026-11-02T19:55:14.905000+01:00",
+              "connected": "2026-11-02T19:55:16.271000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.366,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            },
+            {
+              "start": "2026-11-02T20:13:36.782000+01:00",
+              "connected": "2026-11-02T20:13:38.146000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.364,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            }
+          ]
+        },
+        "after": {
+          "disconnect_transitions": 9,
+          "reasons": {
+            "ConnectionClosedError(None, None, None)": 4,
+            "RuntimeError('clob ws silent 30s')": 3,
+            "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)": 2
+          },
+          "last": "2026-11-02T22:54:56.821000+01:00",
+          "sum_disconnect_to_connected_seconds": 12.522,
+          "episodes": [
+            {
+              "start": "2026-11-02T20:24:12.189000+01:00",
+              "connected": "2026-11-02T20:24:13.555000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.366,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T20:42:29.162000+01:00",
+              "connected": "2026-11-02T20:42:30.583000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.421,
+              "detail": "RuntimeError('clob ws silent 30s')"
+            },
+            {
+              "start": "2026-11-02T20:56:35.258000+01:00",
+              "connected": "2026-11-02T20:56:36.628000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.37,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            },
+            {
+              "start": "2026-11-02T21:00:25.455000+01:00",
+              "connected": "2026-11-02T21:00:26.843000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.388,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T21:02:18.318000+01:00",
+              "connected": "2026-11-02T21:02:19.689000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.371,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T22:09:04.287000+01:00",
+              "connected": "2026-11-02T22:09:05.680000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.393,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T22:17:31.274000+01:00",
+              "connected": "2026-11-02T22:17:32.635000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.361,
+              "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)"
+            },
+            {
+              "start": "2026-11-02T22:26:46.642000+01:00",
+              "connected": "2026-11-02T22:26:48.129000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.487,
+              "detail": "RuntimeError('clob ws silent 30s')"
+            },
+            {
+              "start": "2026-11-02T22:54:56.821000+01:00",
+              "connected": "2026-11-02T22:54:58.186000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 1.365,
+              "detail": "RuntimeError('clob ws silent 30s')"
+            }
+          ]
+        }
+      }
+    },
+    "binance": {
+      "fix_boundary": "2026-11-02T20:22:16.151000+01:00",
+      "note": "CLOB/BN shared feed infrastructure fix deployed 20:17:39; re-deployed 20:22:16. BN latest 21:39 instrumentation is not a transport fix.",
+      "groups": {
+        "before": {
+          "disconnect_transitions": 1,
+          "reasons": {
+            "ConnectionResetError()": 1
+          },
+          "last": "2026-11-02T17:55:05.481000+01:00",
+          "sum_disconnect_to_connected_seconds": 158.435,
+          "episodes": [
+            {
+              "start": "2026-11-02T17:55:05.481000+01:00",
+              "connected": "2026-11-02T17:57:43.916000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 158.435,
+              "detail": "ConnectionResetError()"
+            }
+          ]
+        },
+        "after": {
+          "disconnect_transitions": 4,
+          "reasons": {
+            "TimeoutError()": 3,
+            "ConnectionClosedError(None, None, None)": 1
+          },
+          "last": "2026-11-02T22:54:56.313000+01:00",
+          "sum_disconnect_to_connected_seconds": 9.069,
+          "episodes": [
+            {
+              "start": "2026-11-02T20:42:23.025000+01:00",
+              "connected": "2026-11-02T20:42:25.399000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 2.374,
+              "detail": "TimeoutError()"
+            },
+            {
+              "start": "2026-11-02T22:09:04.281000+01:00",
+              "connected": "2026-11-02T22:09:06.652000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 2.371,
+              "detail": "ConnectionClosedError(None, None, None)"
+            },
+            {
+              "start": "2026-11-02T22:26:57.057000+01:00",
+              "connected": "2026-11-02T22:26:59.084000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 2.027,
+              "detail": "TimeoutError()"
+            },
+            {
+              "start": "2026-11-02T22:54:56.313000+01:00",
+              "connected": "2026-11-02T22:54:58.610000+01:00",
+              "subscribing": null,
+              "seconds_to_connected": 2.297,
+              "detail": "TimeoutError()"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "windows_since_2140": [
+    {
+      "market_start": 1793652000,
+      "ref_twap": 76772.02256406572,
+      "ref_status": "ok",
+      "binance_open": 76872.72,
+      "binance_cov": 0.875,
+      "book_cov": 0.9958,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793652766604,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.95,
+      "observed_v3": 1,
+      "eligible_v3": 1,
+      "cov_v3_status": "ok",
+      "open_berlin": "2026-11-02T21:40:00+01:00",
+      "finalized_berlin": "2026-11-02T21:52:46.604000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 228,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 12
+      }
+    },
+    {
+      "market_start": 1793652300,
+      "ref_twap": 76773.3020138233,
+      "ref_status": "ok",
+      "binance_open": 76896.0,
+      "binance_cov": 0.7958,
+      "book_cov": 1.0,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793653086950,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.9,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 216/240 s, book 1.000",
+      "open_berlin": "2026-11-02T21:45:00+01:00",
+      "finalized_berlin": "2026-11-02T21:58:06.950000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 24,
+        "covered": 216
+      }
+    },
+    {
+      "market_start": 1793652600,
+      "ref_twap": 76862.05377167648,
+      "ref_status": "ok",
+      "binance_open": 76997.72,
+      "binance_cov": 0.8417,
+      "book_cov": 0.9583,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793653367273,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.8917,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 214/240 s, book 0.958",
+      "open_berlin": "2026-11-02T21:50:00+01:00",
+      "finalized_berlin": "2026-11-02T22:02:47.273000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 214,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 17,
+        "gap_or_stale_message_taint": 9
+      }
+    },
+    {
+      "market_start": 1793652900,
+      "ref_twap": 76800.83749035942,
+      "ref_status": "ok",
+      "binance_open": 76928.51,
+      "binance_cov": 0.8417,
+      "book_cov": 0.9958,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793653687614,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.9208,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 221/240 s, book 0.996",
+      "open_berlin": "2026-11-02T21:55:00+01:00",
+      "finalized_berlin": "2026-11-02T22:08:07.614000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 221,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 19
+      }
+    },
+    {
+      "market_start": 1793653200,
+      "ref_twap": 76619.30991383929,
+      "ref_status": "ok",
+      "binance_open": 76779.73,
+      "binance_cov": 0.8958,
+      "book_cov": 1.0,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793653967937,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.9417,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 226/240 s, book 1.000",
+      "open_berlin": "2026-11-02T22:00:00+01:00",
+      "finalized_berlin": "2026-11-02T22:12:47.937000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 226,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 14
+      }
+    },
+    {
+      "market_start": 1793653500,
+      "ref_twap": 76686.55257898352,
+      "ref_status": "ok",
+      "binance_open": 76820.01,
+      "binance_cov": 0.8625,
+      "book_cov": 1.0,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793654288268,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.9167,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 220/240 s, book 1.000",
+      "open_berlin": "2026-11-02T22:05:00+01:00",
+      "finalized_berlin": "2026-11-02T22:18:08.268000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 20,
+        "covered": 220
+      }
+    },
+    {
+      "market_start": 1793653800,
+      "ref_twap": 76758.75932236483,
+      "ref_status": "ok",
+      "binance_open": 76878.0,
+      "binance_cov": 0.7833,
+      "book_cov": 0.9958,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793654608595,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.8917,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 214/240 s, book 0.996",
+      "open_berlin": "2026-11-02T22:10:00+01:00",
+      "finalized_berlin": "2026-11-02T22:23:28.595000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 214,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 26
+      }
+    },
+    {
+      "market_start": 1793654100,
+      "ref_twap": 76705.2623953526,
+      "ref_status": "ok",
+      "binance_open": 76844.0,
+      "binance_cov": 0.8458,
+      "book_cov": 0.9917,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793654838894,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.9375,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 225/240 s, book 0.992",
+      "open_berlin": "2026-11-02T22:15:00+01:00",
+      "finalized_berlin": "2026-11-02T22:27:18.894000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 225,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 15
+      }
+    },
+    {
+      "market_start": 1793654400,
+      "ref_twap": 76776.70378037075,
+      "ref_status": "ok",
+      "binance_open": 76901.25,
+      "binance_cov": 0.7833,
+      "book_cov": 0.9958,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793655159225,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.9167,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 220/240 s, book 0.996",
+      "open_berlin": "2026-11-02T22:20:00+01:00",
+      "finalized_berlin": "2026-11-02T22:32:39.225000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 220,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 20
+      }
+    },
+    {
+      "market_start": 1793654700,
+      "ref_twap": 76743.50572987816,
+      "ref_status": "ok",
+      "binance_open": 76868.63,
+      "binance_cov": 0.6,
+      "book_cov": 0.8042,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793655449617,
+      "binance_cov_v2": 0.7417,
+      "observed_v2": 0,
+      "eligible_v2": 0,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.6542,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 157/240 s, book 0.804",
+      "open_berlin": "2026-11-02T22:25:00+01:00",
+      "finalized_berlin": "2026-11-02T22:37:29.617000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 157,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 14,
+        "gap_or_stale_message_taint": 69
+      }
+    },
+    {
+      "market_start": 1793655000,
+      "ref_twap": 76651.3723690777,
+      "ref_status": "ok",
+      "binance_open": 76798.01,
+      "binance_cov": 0.8542,
+      "book_cov": 0.9958,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793655836510,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.9125,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 219/240 s, book 0.996",
+      "open_berlin": "2026-11-02T22:30:00+01:00",
+      "finalized_berlin": "2026-11-02T22:43:56.510000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 219,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 21
+      }
+    },
+    {
+      "market_start": 1793655300,
+      "ref_twap": 76698.64737794506,
+      "ref_status": "ok",
+      "binance_open": 76850.4,
+      "binance_cov": 0.8333,
+      "book_cov": 1.0,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793656026886,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.9333,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 224/240 s, book 1.000",
+      "open_berlin": "2026-11-02T22:35:00+01:00",
+      "finalized_berlin": "2026-11-02T22:47:06.886000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 16,
+        "covered": 224
+      }
+    },
+    {
+      "market_start": 1793655600,
+      "ref_twap": 76822.57632048544,
+      "ref_status": "ok",
+      "binance_open": 76960.0,
+      "binance_cov": 0.7917,
+      "book_cov": 0.9958,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793656387260,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.9458,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 227/240 s, book 0.996",
+      "open_berlin": "2026-11-02T22:40:00+01:00",
+      "finalized_berlin": "2026-11-02T22:53:07.260000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 227,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 13
+      }
+    },
+    {
+      "market_start": 1793655900,
+      "ref_twap": null,
+      "ref_status": "missing",
+      "binance_open": 76970.39,
+      "binance_cov": 0.7625,
+      "book_cov": 1.0,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "",
+      "finalized_ms": 1793656649450,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 0,
+      "eligible_v2": 0,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.8375,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "excluded: opening Chainlink reference missing",
+      "open_berlin": "2026-11-02T22:45:00+01:00",
+      "finalized_berlin": "2026-11-02T22:57:29.450000+01:00",
+      "known_in_report": true,
+      "v3_second_first_failure_counts": {
+        "covered": 201,
+        "no_bar_received_by_second_end_with_original_source_age_le_2s": 39
+      }
+    },
+    {
+      "market_start": 1793656200,
+      "ref_twap": 76693.05553163472,
+      "ref_status": "ok",
+      "binance_open": 76810.0,
+      "binance_cov": 0.8167,
+      "book_cov": 1.0,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "ref-ptb=+0.0000",
+      "finalized_ms": 1793656949747,
+      "binance_cov_v2": 1.0,
+      "observed_v2": 1,
+      "eligible_v2": 1,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.8917,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "not observed: binance v3 214/240 s, book 1.000",
+      "open_berlin": "2026-11-02T22:50:00+01:00",
+      "finalized_berlin": "2026-11-02T23:02:29.747000+01:00",
+      "known_in_report": false
+    },
+    {
+      "market_start": 1793656500,
+      "ref_twap": null,
+      "ref_status": "missing",
+      "binance_open": 76879.81,
+      "binance_cov": 0.5625,
+      "book_cov": 0.6625,
+      "observed": 0,
+      "eligible": 0,
+      "settled": 1,
+      "notes": "",
+      "finalized_ms": 1793657310266,
+      "binance_cov_v2": 0.6833,
+      "observed_v2": 0,
+      "eligible_v2": 0,
+      "cov_rule": "cov-v1-strict+cov-v2-connected-age5s+cov-v3-healthy-fresh-nogap",
+      "binance_cov_v3": 0.625,
+      "observed_v3": 0,
+      "eligible_v3": 0,
+      "cov_v3_status": "excluded: opening Chainlink reference missing",
+      "open_berlin": "2026-11-02T22:55:00+01:00",
+      "finalized_berlin": "2026-11-02T23:08:30.266000+01:00",
+      "known_in_report": false
+    }
+  ],
+  "freeze": {
+    "orders": [
+      {
+        "id": 29,
+        "play": "C",
+        "market_start": 1793656200,
+        "token": "78870454803842105639187585259768312187990871890886917185787247193909685033657",
+        "outcome": "Down",
+        "kind": "taker",
+        "price": 0.32,
+        "shares": 29.83,
+        "filled": 29.83,
+        "status": "filled",
+        "created_ms": 1793656401755,
+        "live_ms": 1793656402055,
+        "cancel_req_ms": null,
+        "cancel_eff_ms": null,
+        "reserved": 0.0,
+        "queue_ahead": null,
+        "pair_id": "C",
+        "reason": "edge 0.0599",
+        "fee_rate": 0.07,
+        "fee_exp": 1.0,
+        "sim_version": "exec-v2-2026-11-02",
+        "time_berlin": "2026-11-02T22:53:21.755000+01:00"
+      },
+      {
+        "id": 30,
+        "play": "C",
+        "market_start": 1793657100,
+        "token": "36397336180331575653819928677670416507376493641635306696377829993037846665810",
+        "outcome": "Down",
+        "kind": "taker",
+        "price": 0.35,
+        "shares": 27.32,
+        "filled": 27.32,
+        "status": "filled",
+        "created_ms": 1793657299245,
+        "live_ms": 1793657299545,
+        "cancel_req_ms": null,
+        "cancel_eff_ms": null,
+        "reserved": 0.0,
+        "queue_ahead": null,
+        "pair_id": "C",
+        "reason": "edge 0.0877",
+        "fee_rate": 0.07,
+        "fee_exp": 1.0,
+        "sim_version": "exec-v2-2026-11-02",
+        "time_berlin": "2026-11-02T23:08:19.245000+01:00"
+      }
+    ],
+    "fills": [
+      {
+        "id": 20,
+        "order_id": 29,
+        "play": "C",
+        "market_start": 1793656200,
+        "token": "78870454803842105639187585259768312187990871890886917185787247193909685033657",
+        "outcome": "Down",
+        "price": 0.3,
+        "shares": 29.83,
+        "fee": 0.43851,
+        "liquidity": "taker",
+        "sim_ms": 1793656402261,
+        "evidence": "{\"model\": \"taker_walk_v2\", \"sim_version\": \"exec-v2-2026-11-02\", \"live_ms\": 1793656402055, \"book_src_ms\": 1793656402187, \"book_recv_ms\": 1793656402261, \"pre_arrival_recv_ms\": 1793656402005, \"level\": 0.3, \"level_size_now\": 969.52, \"level_size_pre\": 525.17}",
+        "evidence_key": "walk0@0.3",
+        "time_berlin": "2026-11-02T22:53:22.261000+01:00"
+      },
+      {
+        "id": 21,
+        "order_id": 30,
+        "play": "C",
+        "market_start": 1793657100,
+        "token": "36397336180331575653819928677670416507376493641635306696377829993037846665810",
+        "outcome": "Down",
+        "price": 0.31,
+        "shares": 27.32,
+        "fee": 0.40907,
+        "liquidity": "taker",
+        "sim_ms": 1793657299749,
+        "evidence": "{\"model\": \"taker_walk_v2\", \"sim_version\": \"exec-v2-2026-11-02\", \"live_ms\": 1793657299545, \"book_src_ms\": 1793657299702, \"book_recv_ms\": 1793657299743, \"pre_arrival_recv_ms\": 1793657299496, \"level\": 0.31, \"level_size_now\": 1106.12, \"level_size_pre\": 45.75}",
+        "evidence_key": "walk0@0.31",
+        "time_berlin": "2026-11-02T23:08:19.749000+01:00"
+      }
+    ],
+    "decisions": [
+      {
+        "id": 2008,
+        "ts_ms": 1793656204556,
+        "market_start": 1793656200,
+        "play": "A",
+        "elapsed": 4.556,
+        "action": "reject",
+        "reason": "leg fair value below bid",
+        "inputs": "{\"p_up\": 0.357}",
+        "time_berlin": "2026-11-02T22:50:04.556000+01:00"
+      },
+      {
+        "id": 2009,
+        "ts_ms": 1793656254369,
+        "market_start": 1793656200,
+        "play": "A",
+        "elapsed": 54.369,
+        "action": "reject",
+        "reason": "post-only bid would cross the ask",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T22:50:54.369000+01:00"
+      },
+      {
+        "id": 2010,
+        "ts_ms": 1793656254874,
+        "market_start": 1793656200,
+        "play": "A",
+        "elapsed": 54.874,
+        "action": "reject",
+        "reason": "too late in play A window",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T22:50:54.874000+01:00"
+      },
+      {
+        "id": 2011,
+        "ts_ms": 1793656260183,
+        "market_start": 1793656200,
+        "play": "B",
+        "elapsed": 60.183,
+        "action": "reject",
+        "reason": "move below $60",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T22:51:00.183000+01:00"
+      },
+      {
+        "id": 2012,
+        "ts_ms": 1793656380247,
+        "market_start": 1793656200,
+        "play": "C",
+        "elapsed": 180.247,
+        "action": "reject",
+        "reason": "no outcome priced 0.25-0.35",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T22:53:00.247000+01:00"
+      },
+      {
+        "id": 2013,
+        "ts_ms": 1793656393414,
+        "market_start": 1793656200,
+        "play": "C",
+        "elapsed": 193.414,
+        "action": "reject",
+        "reason": "edge -0.0154 < 0.03 at ask 0.35",
+        "inputs": "{\"p\": 0.3555, \"side\": \"Down\"}",
+        "time_berlin": "2026-11-02T22:53:13.414000+01:00"
+      },
+      {
+        "id": 2014,
+        "ts_ms": 1793656393667,
+        "market_start": 1793656200,
+        "play": "C",
+        "elapsed": 193.667,
+        "action": "reject",
+        "reason": "edge 0.0048 < 0.03 at ask 0.33",
+        "inputs": "{\"p\": 0.3553, \"side\": \"Down\"}",
+        "time_berlin": "2026-11-02T22:53:13.667000+01:00"
+      },
+      {
+        "id": 2015,
+        "ts_ms": 1793656393921,
+        "market_start": 1793656200,
+        "play": "C",
+        "elapsed": 193.921,
+        "action": "reject",
+        "reason": "edge -0.0057 < 0.03 at ask 0.34",
+        "inputs": "{\"p\": 0.355, \"side\": \"Down\"}",
+        "time_berlin": "2026-11-02T22:53:13.921000+01:00"
+      },
+      {
+        "id": 2016,
+        "ts_ms": 1793656394174,
+        "market_start": 1793656200,
+        "play": "C",
+        "elapsed": 194.174,
+        "action": "reject",
+        "reason": "edge 0.0013 < 0.03 at ask 0.34",
+        "inputs": "{\"p\": 0.362, \"side\": \"Down\"}",
+        "time_berlin": "2026-11-02T22:53:14.174000+01:00"
+      },
+      {
+        "id": 2017,
+        "ts_ms": 1793656394428,
+        "market_start": 1793656200,
+        "play": "C",
+        "elapsed": 194.428,
+        "action": "reject",
+        "reason": "no outcome priced 0.25-0.35",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T22:53:14.428000+01:00"
+      },
+      {
+        "id": 2018,
+        "ts_ms": 1793656401503,
+        "market_start": 1793656200,
+        "play": "C",
+        "elapsed": 201.503,
+        "action": "reject",
+        "reason": "edge 0.0294 < 0.03 at ask 0.35",
+        "inputs": "{\"p\": 0.4003, \"side\": \"Down\"}",
+        "time_berlin": "2026-11-02T22:53:21.503000+01:00"
+      },
+      {
+        "id": 2019,
+        "ts_ms": 1793656401755,
+        "market_start": 1793656200,
+        "play": "C",
+        "elapsed": 201.755,
+        "action": "enter",
+        "reason": "buy Down 29.83@<= 0.32",
+        "inputs": "{\"order\": 29, \"p\": 0.40011227163880825, \"limit\": 0.32, \"best_ask\": 0.3, \"edge_at_limit\": 0.05988027163880825, \"shares\": 29.83, \"dist\": 5.148417552933097, \"sigma\": 2.6657960453783907, \"x\": 76698.20394918765, \"K\": 76693.05553163472, \"basis\": -134.69605081234477}",
+        "time_berlin": "2026-11-02T22:53:21.755000+01:00"
+      },
+      {
+        "id": 2020,
+        "ts_ms": 1793656564784,
+        "market_start": 1793656500,
+        "play": "*",
+        "elapsed": 64.784,
+        "action": "skip",
+        "reason": "opening reference (TWAP60 at start) not established -> window skipped",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T22:56:04.784000+01:00"
+      },
+      {
+        "id": 2021,
+        "ts_ms": 1793656804595,
+        "market_start": 1793656800,
+        "play": "A",
+        "elapsed": 4.595,
+        "action": "reject",
+        "reason": "brain unavailable (insufficient data)",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T23:00:04.595000+01:00"
+      },
+      {
+        "id": 2022,
+        "ts_ms": 1793656854890,
+        "market_start": 1793656800,
+        "play": "A",
+        "elapsed": 54.89,
+        "action": "reject",
+        "reason": "too late in play A window",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T23:00:54.890000+01:00"
+      },
+      {
+        "id": 2023,
+        "ts_ms": 1793656860167,
+        "market_start": 1793656800,
+        "play": "B",
+        "elapsed": 60.167,
+        "action": "reject",
+        "reason": "brain unavailable",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T23:01:00.167000+01:00"
+      },
+      {
+        "id": 2024,
+        "ts_ms": 1793656879013,
+        "market_start": 1793656800,
+        "play": "B",
+        "elapsed": 79.013,
+        "action": "reject",
+        "reason": "move below $60",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T23:01:19.013000+01:00"
+      },
+      {
+        "id": 2025,
+        "ts_ms": 1793656980070,
+        "market_start": 1793656800,
+        "play": "C",
+        "elapsed": 180.07,
+        "action": "reject",
+        "reason": "price not within $15 of reference",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T23:03:00.070000+01:00"
+      },
+      {
+        "id": 2026,
+        "ts_ms": 1793657101931,
+        "market_start": 1793657100,
+        "play": "A",
+        "elapsed": 1.931,
+        "action": "reject",
+        "reason": "leg fair value below bid",
+        "inputs": "{\"p_up\": 0.3563}",
+        "time_berlin": "2026-11-02T23:05:01.931000+01:00"
+      },
+      {
+        "id": 2027,
+        "ts_ms": 1793657154748,
+        "market_start": 1793657100,
+        "play": "A",
+        "elapsed": 54.748,
+        "action": "reject",
+        "reason": "too late in play A window",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T23:05:54.748000+01:00"
+      },
+      {
+        "id": 2028,
+        "ts_ms": 1793657160037,
+        "market_start": 1793657100,
+        "play": "B",
+        "elapsed": 60.037,
+        "action": "reject",
+        "reason": "move below $60",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T23:06:00.037000+01:00"
+      },
+      {
+        "id": 2029,
+        "ts_ms": 1793657280128,
+        "market_start": 1793657100,
+        "play": "C",
+        "elapsed": 180.128,
+        "action": "reject",
+        "reason": "no outcome priced 0.25-0.35",
+        "inputs": "{}",
+        "time_berlin": "2026-11-02T23:08:00.128000+01:00"
+      },
+      {
+        "id": 2030,
+        "ts_ms": 1793657299245,
+        "market_start": 1793657100,
+        "play": "C",
+        "elapsed": 199.245,
+        "action": "enter",
+        "reason": "buy Down 27.32@<= 0.35",
+        "inputs": "{\"order\": 30, \"p\": 0.45862933272175643, \"limit\": 0.35, \"best_ask\": 0.34, \"edge_at_limit\": 0.08770433272175646, \"shares\": 27.32, \"dist\": 2.222454166330863, \"sigma\": 2.744597778912554, \"x\": 76716.79660856733, \"K\": 76714.574154401, \"basis\": -137.70339143267483}",
+        "time_berlin": "2026-11-02T23:08:19.245000+01:00"
+      }
+    ]
+  },
+  "receipt_gaps": {
+    "rtds": [
+      {
+        "gap_seconds": 758.693,
+        "from": "2026-11-02T20:41:34.675000+01:00",
+        "to": "2026-11-02T20:54:13.368000+01:00"
+      },
+      {
+        "gap_seconds": 304.961,
+        "from": "2026-11-02T19:21:13.905000+01:00",
+        "to": "2026-11-02T19:26:18.866000+01:00"
+      },
+      {
+        "gap_seconds": 90.391,
+        "from": "2026-11-02T17:56:12.697000+01:00",
+        "to": "2026-11-02T17:57:43.088000+01:00"
+      },
+      {
+        "gap_seconds": 82.906,
+        "from": "2026-11-02T22:54:57.346000+01:00",
+        "to": "2026-11-02T22:56:20.252000+01:00"
+      },
+      {
+        "gap_seconds": 57.034,
+        "from": "2026-11-02T22:25:51.230000+01:00",
+        "to": "2026-11-02T22:26:48.264000+01:00"
+      },
+      {
+        "gap_seconds": 51.556,
+        "from": "2026-11-02T18:12:30.150000+01:00",
+        "to": "2026-11-02T18:13:21.706000+01:00"
+      },
+      {
+        "gap_seconds": 36.521,
+        "from": "2026-11-02T22:54:20.825000+01:00",
+        "to": "2026-11-02T22:54:57.346000+01:00"
+      },
+      {
+        "gap_seconds": 28.614,
+        "from": "2026-11-02T18:11:51.577000+01:00",
+        "to": "2026-11-02T18:12:20.191000+01:00"
+      },
+      {
+        "gap_seconds": 27.907,
+        "from": "2026-11-02T20:41:06.768000+01:00",
+        "to": "2026-11-02T20:41:34.675000+01:00"
+      },
+      {
+        "gap_seconds": 12.783,
+        "from": "2026-11-02T18:09:56.086000+01:00",
+        "to": "2026-11-02T18:10:08.869000+01:00"
+      }
+    ],
+    "binance": [
+      {
+        "gap_seconds": 304.743,
+        "from": "2026-11-02T19:21:15.140000+01:00",
+        "to": "2026-11-02T19:26:19.883000+01:00"
+      },
+      {
+        "gap_seconds": 81.974,
+        "from": "2026-11-02T22:54:59.015000+01:00",
+        "to": "2026-11-02T22:56:20.989000+01:00"
+      },
+      {
+        "gap_seconds": 74.676,
+        "from": "2026-11-02T20:41:11.332000+01:00",
+        "to": "2026-11-02T20:42:26.008000+01:00"
+      },
+      {
+        "gap_seconds": 68.805,
+        "from": "2026-11-02T22:25:52.180000+01:00",
+        "to": "2026-11-02T22:27:00.985000+01:00"
+      },
+      {
+        "gap_seconds": 52.177,
+        "from": "2026-11-02T18:12:29.524000+01:00",
+        "to": "2026-11-02T18:13:21.701000+01:00"
+      },
+      {
+        "gap_seconds": 34.253,
+        "from": "2026-11-02T22:54:24.762000+01:00",
+        "to": "2026-11-02T22:54:59.015000+01:00"
+      },
+      {
+        "gap_seconds": 15.232,
+        "from": "2026-11-02T18:12:00.089000+01:00",
+        "to": "2026-11-02T18:12:15.321000+01:00"
+      },
+      {
+        "gap_seconds": 10.917,
+        "from": "2026-11-02T21:52:15.593000+01:00",
+        "to": "2026-11-02T21:52:26.510000+01:00"
+      },
+      {
+        "gap_seconds": 10.82,
+        "from": "2026-11-02T18:10:00.116000+01:00",
+        "to": "2026-11-02T18:10:10.936000+01:00"
+      },
+      {
+        "gap_seconds": 9.173,
+        "from": "2026-11-02T20:00:02.850000+01:00",
+        "to": "2026-11-02T20:00:12.023000+01:00"
+      }
+    ]
+  },
+  "current_version_counters": [
+    {
+      "epoch": "exec-v1-provisional",
+      "from_market": 0,
+      "to_market": 1793646300,
+      "windows_settled": 26,
+      "adequately_observed": 13,
+      "eligible": 13,
+      "adequately_observed_v2": 21,
+      "eligible_v2": 21,
+      "v2_not_computed": 0,
+      "adequately_observed_v3": 0,
+      "eligible_v3": 0,
+      "v3_determinable": 0,
+      "v3_undeterminable": 26,
+      "v3_not_computed": 0,
+      "coverage_rules": {
+        "adequately_observed/eligible": "cov-v1-strict",
+        "*_v2": "cov-v2-connected-age5s (adopted 2026-11-02 21:10 Berlin)",
+        "*_v3": "cov-v3-healthy-fresh-nogap (adopted 2026-11-02 21:34 Berlin; current)"
+      },
+      "skipped_no_ref": 1,
+      "orders": 14,
+      "orders_with_fills": 8,
+      "fills": 8,
+      "fees_paid": 1.84999,
+      "positions": 8,
+      "positions_settled": 8,
+      "wins": 5,
+      "realized_pnl": 7.85881,
+      "open_cost_incl_fees": 0
+    },
+    {
+      "epoch": "exec-v2-2026-11-02",
+      "from_market": 1793646300,
+      "to_market": null,
+      "windows_settled": 75,
+      "adequately_observed": 2,
+      "eligible": 2,
+      "adequately_observed_v2": 47,
+      "eligible_v2": 46,
+      "v2_not_computed": 0,
+      "adequately_observed_v3": 9,
+      "eligible_v3": 8,
+      "v3_determinable": 56,
+      "v3_undeterminable": 19,
+      "v3_not_computed": 0,
+      "coverage_rules": {
+        "adequately_observed/eligible": "cov-v1-strict",
+        "*_v2": "cov-v2-connected-age5s (adopted 2026-11-02 21:10 Berlin)",
+        "*_v3": "cov-v3-healthy-fresh-nogap (adopted 2026-11-02 21:34 Berlin; current)"
+      },
+      "skipped_no_ref": 12,
+      "orders": 20,
+      "orders_with_fills": 16,
+      "fills": 17,
+      "fees_paid": 3.42435,
+      "positions": 16,
+      "positions_settled": 16,
+      "wins": 10,
+      "realized_pnl": -22.67045,
+      "open_cost_incl_fees": 0
+    }
+  ],
+  "fingerprint": {
+    "sim": "exec-v2-2026-11-02",
+    "params": "v1-2026-11-02",
+    "strategy": "plays-BC-v1-2026-11-02",
+    "plays": [
+      "B",
+      "C"
+    ],
+    "frozen": "5f81603afab4",
+    "risk": {
+      "base": 10.0,
+      "max_open": 100.0,
+      "daily": 30.0,
+      "weekly": 100.0,
+      "edge": 0.03,
+      "slip": 0.005
+    },
+    "latency": {
+      "order": 300,
+      "cancel": 300
+    },
+    "code": "d5a0f99feccf"
+  }
+}

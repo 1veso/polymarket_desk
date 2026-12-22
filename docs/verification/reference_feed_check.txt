@@ -1,0 +1,30 @@
+Reference-feed correspondence check, generated 2026-11-02 20:17:27 Berlin
+Recorded stream: RTDS wss://ws-live-data.polymarket.com topic crypto_prices_twap_sixty symbol btc/usd (Chainlink BTC/USD TWAP-60s data stream relay)
+Official values: markets.official_ptb / official_final as published by Polymarket for each resolved window
+17:55 | Down | ptb official=77399.08055971388 recorded=77399.08055971388 diff=+0.000000 | final official=77389.40533669369 recorded=77389.40533669369 diff=+0.000000 | rule(final>=ptb)->Down OK
+18:00 | Up | ptb official=77389.40533669369 recorded=77389.40533669369 diff=+0.000000 | final official=77398.78324127219 recorded=77398.78324127219 diff=+0.000000 | rule(final>=ptb)->Up OK
+18:05 | Down | ptb official=77398.78324127219 recorded=77398.78324127219 diff=+0.000000 | final official=77333.74106637556 recorded=77333.74106637556 diff=+0.000000 | rule(final>=ptb)->Down OK
+18:10 | Down | ptb official=77333.74106637556 recorded=77333.74106637556 diff=+0.000000 | final official=77304.01180112491 recorded=77304.01180112491 diff=+0.000000 | rule(final>=ptb)->Down OK
+18:15 | Up | ptb official=77304.01180112491 recorded=77304.01180112491 diff=+0.000000 | final official=77347.44396566419 recorded=77347.44396566419 diff=+0.000000 | rule(final>=ptb)->Up OK
+18:20 | Down | ptb official=77347.44396566419 recorded=77347.44396566419 diff=+0.000000 | final official=77210.40910582582 recorded=77210.40910582582 diff=+0.000000 | rule(final>=ptb)->Down OK
+18:25 | Down | ptb official=77210.40910582582 recorded=77210.40910582582 diff=+0.000000 | final official=77056.06134297868 recorded=77056.06134297868 diff=+0.000000 | rule(final>=ptb)->Down OK
+18:30 | Down | ptb official=77056.06134297868 recorded=77056.06134297868 diff=+0.000000 | final official=76955.89475251107 recorded=76955.89475251107 diff=+0.000000 | rule(final>=ptb)->Down OK
+18:35 | Up | ptb official=76955.89475251107 recorded=76955.89475251107 diff=+0.000000 | final official=76956.22716026969 recorded=76956.22716026969 diff=+0.000000 | rule(final>=ptb)->Up OK
+18:40 | Down | ptb official=76956.22716026969 recorded=76956.22716026969 diff=+0.000000 | final official=76899.29225552529 recorded=76899.29225552529 diff=+0.000000 | rule(final>=ptb)->Down OK
+18:45 | Down | ptb official=76899.29225552529 recorded=76899.29225552529 diff=+0.000000 | final official=76849.51821207843 recorded=76849.51821207843 diff=+0.000000 | rule(final>=ptb)->Down OK
+18:50 | Up | ptb official=76849.51821207843 recorded=76849.51821207843 diff=+0.000000 | final official=76860.97583274102 recorded=76860.97583274102 diff=+0.000000 | rule(final>=ptb)->Up OK
+18:55 | Up | ptb official=76860.97583274102 recorded=76860.97583274102 diff=+0.000000 | final official=77072.87710936797 recorded=77072.87710936797 diff=+0.000000 | rule(final>=ptb)->Up OK
+19:00 | Up | ptb official=77072.87710936797 recorded=77072.87710936797 diff=+0.000000 | final official=77171.08200085064 recorded=77171.08200085064 diff=+0.000000 | rule(final>=ptb)->Up OK
+19:05 | Up | ptb official=77171.08200085064 recorded=77171.08200085064 diff=+0.000000 | final official=77219.01734166856 recorded=77219.01734166856 diff=+0.000000 | rule(final>=ptb)->Up OK
+19:10 | Down | ptb official=77219.01734166856 recorded=77219.01734166856 diff=+0.000000 | final official=77165.9365420074 recorded=77165.9365420074 diff=+0.000000 | rule(final>=ptb)->Down OK
+19:15 | Down | ptb official=77165.9365420074 recorded=77165.9365420074 diff=+0.000000 | final official=77070.83859586483 recorded=77070.83859586483 diff=+0.000000 | rule(final>=ptb)->Down OK
+19:20 | Down | ptb official=77070.83859586483 recorded=77070.83859586483 diff=+0.000000 | final official=77017.85743478467 recorded=MISSING | rule(final>=ptb)->Down OK
+19:25 | Down | ptb official=77017.85743478467 recorded=MISSING | final official=76877.75432339865 recorded=76877.75432339865 diff=+0.000000 | rule(final>=ptb)->Down OK
+19:30 | Down | ptb official=76877.75432339865 recorded=76877.75432339865 diff=+0.000000 | final official=76864.05058490319 recorded=76864.05058490319 diff=+0.000000 | rule(final>=ptb)->Down OK
+19:35 | Up | ptb official=76864.05058490319 recorded=76864.05058490319 diff=+0.000000 | final official=76979.52716973826 recorded=76979.52716973826 diff=+0.000000 | rule(final>=ptb)->Up OK
+19:40 | Down | ptb official=76979.52716973826 recorded=76979.52716973826 diff=+0.000000 | final official=76805.84368049807 recorded=76805.84368049807 diff=+0.000000 | rule(final>=ptb)->Down OK
+19:45 | Up | ptb official=76805.84368049807 recorded=76805.84368049807 diff=+0.000000 | final official=76893.25286293357 recorded=76893.25286293357 diff=+0.000000 | rule(final>=ptb)->Up OK
+19:50 | Up | ptb official=76893.25286293357 recorded=76893.25286293357 diff=+0.000000 | final official=76894.98520383348 recorded=76894.98520383348 diff=+0.000000 | rule(final>=ptb)->Up OK
+19:55 | Down | ptb official=76894.98520383348 recorded=76894.98520383348 diff=+0.000000 | final official=76875.11383634695 recorded=76875.11383634695 diff=+0.000000 | rule(final>=ptb)->Down OK
+20:00 | Down | ptb official=76875.11383634695 recorded=76875.11383634695 diff=+0.000000 | final official=76831.0187354569 recorded=76831.0187354569 diff=+0.000000 | rule(final>=ptb)->Down OK
+SUMMARY: 26 resolved windows, 52 boundary points, 50 exact matches, 2 not matched (missing in recording)

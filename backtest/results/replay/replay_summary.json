@@ -1,0 +1,409 @@
+{
+ "calibration_frozen": {
+  "frozen_at": "2026-11-02T21:18:34+01:00",
+  "fit_on": "dev split only (Berlin 2026-10-03..10-22)",
+  "dev_result_sha": "c6f419d01330358c",
+  "method": "p' = Phi(Phi^-1(p_model)/k), k by min log-loss on dev samples at 60/120/180/240 s",
+  "n": 23036,
+  "k_dev": 1.34,
+  "logloss_dev_raw": 0.42897,
+  "logloss_dev_fit": 0.41783,
+  "live_config_VOL_MULT": 1.0,
+  "applied_to_trading": false,
+  "note": "Diagnostic only. The forward desk keeps VOL_MULT=1.0; adopting k would change the model version and open a new epoch."
+ },
+ "calibration": {
+  "dev": {
+   "60": {
+    "n": 5759,
+    "brier_raw": 0.20192,
+    "brier_frozen_recal": 0.20076,
+    "logloss_raw": 0.59447,
+    "logloss_frozen_recal": 0.58572,
+    "n_mkt": 5748,
+    "brier_model_same_sample": 0.20201,
+    "brier_market": 0.19836
+   },
+   "120": {
+    "n": 5759,
+    "brier_raw": 0.1674,
+    "brier_frozen_recal": 0.16623,
+    "logloss_raw": 0.51785,
+    "logloss_frozen_recal": 0.50252,
+    "n_mkt": 5733,
+    "brier_model_same_sample": 0.16796,
+    "brier_market": 0.16232
+   },
+   "180": {
+    "n": 5759,
+    "brier_raw": 0.12374,
+    "brier_frozen_recal": 0.12322,
+    "logloss_raw": 0.39657,
+    "logloss_frozen_recal": 0.3836,
+    "n_mkt": 5512,
+    "brier_model_same_sample": 0.12905,
+    "brier_market": 0.12155
+   },
+   "240": {
+    "n": 5759,
+    "brier_raw": 0.05873,
+    "brier_frozen_recal": 0.05913,
+    "logloss_raw": 0.20699,
+    "logloss_frozen_recal": 0.19947,
+    "n_mkt": 4227,
+    "brier_model_same_sample": 0.07978,
+    "brier_market": 0.07742
+   },
+   "270": {
+    "n": 5759,
+    "brier_raw": 0.02241,
+    "brier_frozen_recal": 0.02246,
+    "logloss_raw": 0.08075,
+    "logloss_frozen_recal": 0.07607,
+    "n_mkt": 2387,
+    "brier_model_same_sample": 0.05325,
+    "brier_market": 0.03922
+   }
+  },
+  "heldout_previously_inspected": {
+   "60": {
+    "n": 2851,
+    "brier_raw": 0.20714,
+    "brier_frozen_recal": 0.20525,
+    "logloss_raw": 0.61082,
+    "logloss_frozen_recal": 0.59766,
+    "n_mkt": 2846,
+    "brier_model_same_sample": 0.20704,
+    "brier_market": 0.20343
+   },
+   "120": {
+    "n": 2851,
+    "brier_raw": 0.16631,
+    "brier_frozen_recal": 0.16543,
+    "logloss_raw": 0.51991,
+    "logloss_frozen_recal": 0.50279,
+    "n_mkt": 2840,
+    "brier_model_same_sample": 0.16666,
+    "brier_market": 0.16445
+   },
+   "180": {
+    "n": 2851,
+    "brier_raw": 0.11901,
+    "brier_frozen_recal": 0.11855,
+    "logloss_raw": 0.3852,
+    "logloss_frozen_recal": 0.37187,
+    "n_mkt": 2725,
+    "brier_model_same_sample": 0.12399,
+    "brier_market": 0.11893
+   },
+   "240": {
+    "n": 2851,
+    "brier_raw": 0.0564,
+    "brier_frozen_recal": 0.05698,
+    "logloss_raw": 0.20024,
+    "logloss_frozen_recal": 0.19091,
+    "n_mkt": 2063,
+    "brier_model_same_sample": 0.07746,
+    "brier_market": 0.07338
+   },
+   "270": {
+    "n": 2851,
+    "brier_raw": 0.02673,
+    "brier_frozen_recal": 0.02605,
+    "logloss_raw": 0.09754,
+    "logloss_frozen_recal": 0.08623,
+    "n_mkt": 1208,
+    "brier_model_same_sample": 0.06307,
+    "brier_market": 0.0439
+   }
+  }
+ },
+ "dev": {
+  "windows": 5759,
+  "first_start_utc": "2026-10-02T22:00:00+00:00",
+  "last_start_utc": "2026-10-22T21:55:00+00:00",
+  "ALL": {
+   "orders": 2728,
+   "filled_orders": 390,
+   "zero_fill_orders": 2338,
+   "partial": 255,
+   "fill_rate": 0.143,
+   "positions": 390,
+   "independent_windows": 389,
+   "days_with_positions": 20,
+   "unsettled_positions": 0,
+   "shares": 5144.49,
+   "cost": 2358.06,
+   "fees": 66.23,
+   "pnl": 384.63,
+   "wins": 233,
+   "win_rate": 0.5974,
+   "avg_price": 0.4584,
+   "pnl_per_position": 0.9862,
+   "ci95_total_pnl_day_clustered": [
+    62.54,
+    717.55
+   ],
+   "ci95_pnl_per_position_window_clustered": [
+    0.26,
+    1.75
+   ],
+   "worst_day": -27.92,
+   "best_day": 88.75,
+   "losing_days": 6,
+   "days": 20,
+   "max_drawdown_book_equity": 77.0
+  },
+  "B": {
+   "orders": 1537,
+   "filled_orders": 173,
+   "zero_fill_orders": 1364,
+   "partial": 85,
+   "fill_rate": 0.1126,
+   "positions": 173,
+   "independent_windows": 173,
+   "days_with_positions": 17,
+   "unsettled_positions": 0,
+   "shares": 1582.58,
+   "cost": 1289.99,
+   "fees": 14.16,
+   "pnl": 143.63,
+   "wins": 158,
+   "win_rate": 0.9133,
+   "avg_price": 0.8151,
+   "pnl_per_position": 0.8302,
+   "ci95_total_pnl_day_clustered": [
+    65.68,
+    221.65
+   ],
+   "ci95_pnl_per_position_window_clustered": [
+    0.39,
+    1.25
+   ],
+   "worst_day": -10.96,
+   "best_day": 20.77,
+   "losing_days": 2,
+   "days": 20
+  },
+  "C": {
+   "orders": 1191,
+   "filled_orders": 217,
+   "zero_fill_orders": 974,
+   "partial": 170,
+   "fill_rate": 0.1822,
+   "positions": 217,
+   "independent_windows": 217,
+   "days_with_positions": 20,
+   "unsettled_positions": 0,
+   "shares": 3561.91,
+   "cost": 1068.07,
+   "fees": 52.07,
+   "pnl": 241.0,
+   "wins": 75,
+   "win_rate": 0.3456,
+   "avg_price": 0.2999,
+   "pnl_per_position": 1.1106,
+   "ci95_total_pnl_day_clustered": [
+    -31.53,
+    524.09
+   ],
+   "ci95_pnl_per_position_window_clustered": [
+    -0.18,
+    2.44
+   ],
+   "worst_day": -30.85,
+   "best_day": 70.36,
+   "losing_days": 7,
+   "days": 20
+  },
+  "final": {
+   "cash": 1384.63345,
+   "reserved": 0.0,
+   "open_cost": 0,
+   "realized": 384.63345,
+   "start": 1000.0,
+   "book_equity": 1384.63345,
+   "problems": []
+  },
+  "halts_set": [],
+  "weekly_resumes_assumed": [],
+  "order_status": {
+   "expired": 2593,
+   "filled": 135
+  },
+  "risk_rejects": {
+   "worst case would breach daily loss allowance": 454
+  },
+  "lookahead_violations": 0,
+  "sim_versions": [
+   "exec-v2-2026-11-02"
+  ],
+  "epoch_fingerprint": {
+   "sim": "exec-v2-2026-11-02",
+   "params": "v1-2026-11-02",
+   "strategy": "plays-BC-v1-2026-11-02",
+   "plays": [
+    "B",
+    "C"
+   ],
+   "frozen": "5f81603afab4",
+   "risk": {
+    "base": 10.0,
+    "max_open": 100.0,
+    "daily": 30.0,
+    "weekly": 100.0,
+    "edge": 0.03,
+    "slip": 0.005
+   },
+   "latency": {
+    "order": 300,
+    "cancel": 300
+   },
+   "code": "d5a0f99feccf"
+  }
+ },
+ "heldout_previously_inspected": {
+  "windows": 2851,
+  "first_start_utc": "2026-10-22T22:00:00+00:00",
+  "last_start_utc": "2026-11-01T22:55:00+00:00",
+  "ALL": {
+   "orders": 1403,
+   "filled_orders": 181,
+   "zero_fill_orders": 1222,
+   "partial": 127,
+   "fill_rate": 0.129,
+   "positions": 181,
+   "independent_windows": 180,
+   "days_with_positions": 10,
+   "unsettled_positions": 0,
+   "shares": 2249.8,
+   "cost": 1050.16,
+   "fees": 28.51,
+   "pnl": 106.96,
+   "wins": 109,
+   "win_rate": 0.6022,
+   "avg_price": 0.4668,
+   "pnl_per_position": 0.591,
+   "ci95_total_pnl_day_clustered": [
+    -69.06,
+    313.35
+   ],
+   "ci95_pnl_per_position_window_clustered": [
+    -0.42,
+    1.64
+   ],
+   "worst_day": -26.93,
+   "best_day": 70.57,
+   "losing_days": 3,
+   "days": 10,
+   "max_drawdown_book_equity": 76.67
+  },
+  "B": {
+   "orders": 779,
+   "filled_orders": 84,
+   "zero_fill_orders": 695,
+   "partial": 46,
+   "fill_rate": 0.1078,
+   "positions": 84,
+   "independent_windows": 84,
+   "days_with_positions": 10,
+   "unsettled_positions": 0,
+   "shares": 708.6,
+   "cost": 585.33,
+   "fees": 5.88,
+   "pnl": 42.18,
+   "wins": 75,
+   "win_rate": 0.8929,
+   "avg_price": 0.826,
+   "pnl_per_position": 0.5021,
+   "ci95_total_pnl_day_clustered": [
+    8.92,
+    77.24
+   ],
+   "ci95_pnl_per_position_window_clustered": [
+    -0.11,
+    1.05
+   ],
+   "worst_day": -4.13,
+   "best_day": 14.44,
+   "losing_days": 3,
+   "days": 10
+  },
+  "C": {
+   "orders": 624,
+   "filled_orders": 97,
+   "zero_fill_orders": 527,
+   "partial": 81,
+   "fill_rate": 0.1554,
+   "positions": 97,
+   "independent_windows": 97,
+   "days_with_positions": 10,
+   "unsettled_positions": 0,
+   "shares": 1541.2,
+   "cost": 464.83,
+   "fees": 22.62,
+   "pnl": 64.78,
+   "wins": 34,
+   "win_rate": 0.3505,
+   "avg_price": 0.3016,
+   "pnl_per_position": 0.6679,
+   "ci95_total_pnl_day_clustered": [
+    -102.85,
+    258.32
+   ],
+   "ci95_pnl_per_position_window_clustered": [
+    -1.17,
+    2.62
+   ],
+   "worst_day": -27.76,
+   "best_day": 66.41,
+   "losing_days": 4,
+   "days": 10
+  },
+  "final": {
+   "cash": 1106.96233,
+   "reserved": 0.0,
+   "open_cost": 0,
+   "realized": 106.96233000000001,
+   "start": 1000.0,
+   "book_equity": 1106.96233,
+   "problems": []
+  },
+  "halts_set": [],
+  "weekly_resumes_assumed": [],
+  "order_status": {
+   "expired": 1349,
+   "filled": 54
+  },
+  "risk_rejects": {
+   "worst case would breach daily loss allowance": 154
+  },
+  "lookahead_violations": 0,
+  "sim_versions": [
+   "exec-v2-2026-11-02"
+  ],
+  "epoch_fingerprint": {
+   "sim": "exec-v2-2026-11-02",
+   "params": "v1-2026-11-02",
+   "strategy": "plays-BC-v1-2026-11-02",
+   "plays": [
+    "B",
+    "C"
+   ],
+   "frozen": "5f81603afab4",
+   "risk": {
+    "base": 10.0,
+    "max_open": 100.0,
+    "daily": 30.0,
+    "weekly": 100.0,
+    "edge": 0.03,
+    "slip": 0.005
+   },
+   "latency": {
+    "order": 300,
+    "cancel": 300
+   },
+   "code": "d5a0f99feccf"
+  }
+ }
+}

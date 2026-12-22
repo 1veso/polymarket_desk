@@ -1,0 +1,19 @@
+{
+ "start_balance": 1000.0,
+ "free_cash": 1012.66952,
+ "reserved_cash": 0.0,
+ "total_cash": 1012.66952,
+ "open_position_cost_incl_fees": 0,
+ "open_position_value_at_bid": 0.0,
+ "open_position_value_at_mid": 0.0,
+ "unrealized_pnl_at_bid": 0.0,
+ "realized_pnl": 12.66952,
+ "fees_paid_total": 2.87738,
+ "fees_in_settled_positions": 2.87738,
+ "book_equity_cost_basis": 1012.66952,
+ "equity_marked_at_bid": 1012.6695,
+ "identity_check": "free + reserved + open cost(incl fees) == start + realized",
+ "identity_ok": true,
+ "problems": [],
+ "open_positions": []
+}

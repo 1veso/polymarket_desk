@@ -1,0 +1,47 @@
+HOST LIFECYCLE INSPECTION — 2026-11-02T20:37:26+01:00 (Europe/Berlin). Read-only; no reboot, nothing installed or purchased.
+-- PID 1:
+      1 /tini -- /pod-daemon --ssh-auth-sock-path /run/host-services/ssh-auth.sock --ssh-auth-vsock-port 52
+-- uptime:
+ 20:37:26 up  7:14,  0 users,  load average: 3.11, 2.69, 1.85
+-- boot time (btime):
+2026-11-02T13:22:31+01:00
+-- systemd:
+offline
+-- init systems / schedulers present:
+systemctl: /usr/bin/systemctl
+crontab: absent
+cron: absent
+crond: absent
+anacron: absent
+at: absent
+supervisord: absent
+runit: absent
+sv: absent
+s6-svscan: absent
+openrc: absent
+-- /etc/rc.local: ls: cannot access '/etc/rc.local': No such file or directory
+-- /etc/init.d: dbus procps pulseaudio-enable-autospawn sudo x11-common 
+-- cron dirs: ls: cannot access '/var/spool/cron': No such file or directory /etc/cron.daily 
+-- container markers: ls: cannot access '/.dockerenv': No such file or directory ls: cannot access '/run/.containerenv': No such file or directory 
+-- cgroup: 0::/system.slice/pod-xj5hohlzgjbfzogil2csldux64-1bb54378 
+-- persistent paths: /workspace mount:
+/dev/vdb        128G   18G  110G  15% /
+-- desk processes now:
+ 244611     910 bash /workspace/btc5m-desk/bin/supervisor.sh
+ 244622     910 /workspace/btc5m-desk/.venv/bin/python -u /workspace/btc5m-desk/desk.py run
+(two unrelated supervisors belonging to other agents' projects were also running and are omitted; not touched)
+
+CONCLUSION
+- PID 1 is tini -> pod-daemon (a container/pod init), not systemd. systemctl exists but reports "offline", there is no cron/at/
+  rc.local/runit/s6, and /etc/init.d holds only distro stubs. Nothing on this host runs user commands at boot.
+- The filesystem (/workspace on /dev/vdb) persists across box restarts (per the persistent-box design; the box last booted 2026-11-02 13:22 Berlin, before this desk existed, so
+  persistence across a restart was NOT observed for this desk), but PROCESSES DO NOT: after a host/pod restart nothing starts bin/start.sh.
+- Single missing hosting requirement: a host/provider-level start-on-boot hook (or an external scheduler) that runs
+  /workspace/btc5m-desk/bin/start.sh after the box comes up. It cannot be created from inside the box without an init system;
+  nothing was installed or purchased to provide one.
+- Current mitigation: the parent's Grok Bot routines (daily ~23:15, Sunday ~20:00 Berlin) can run bin/start.sh, which is idempotent
+  (docs/verification/supervisor_fault_test.txt §A/B: 10 concurrent calls x3 rounds -> exactly 1 supervisor + 1 service). Worst-case
+  downtime after an unseen box restart = time until the next routine run (up to ~24 h with the current schedule). Recommended
+  (parent's decision): an hourly routine that runs `bin/start.sh && bin/status.sh` and alerts only on change.
+- What was tested: process-level recovery only (supervisor restarts a hung/crashed service; SIGKILL of supervisor+service followed
+  by a cold start.sh = simulated power loss, §E). BOOT RECOVERY IS NOT VERIFIED: no reboot was performed (shared host).

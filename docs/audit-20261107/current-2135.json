@@ -1,0 +1,910 @@
+{
+  "as_of": "2026-11-07T21:36:08.886000+01:00",
+  "as_of_ms": 1794083768886,
+  "note": "Current snapshot; historical Nov2 findings unchanged. Each DB is a separate read transaction, not an atomic multi-DB snapshot.",
+  "engine_pids": [
+    81203
+  ],
+  "heartbeat": {
+    "ts_ms": 1794083767913,
+    "pid": 81203,
+    "started_ms": 1794082600502,
+    "status": "running",
+    "reason": "scanning",
+    "mode": "paper",
+    "params": "v1-2026-11-02",
+    "sim": "exec-v2-2026-11-02",
+    "epoch": "exec-v2-2026-11-02",
+    "bn_price": 75732.0,
+    "bn_age_ms": 714,
+    "twap_age_ms": 3536,
+    "markets": [
+      1794082500,
+      1794082800,
+      1794083100,
+      1794083400,
+      1794083700,
+      1794084000
+    ],
+    "feeds": {
+      "rtds": [
+        "connected",
+        1794083748611,
+        "fresh twap after 0.2s"
+      ],
+      "gamma": [
+        "error",
+        1794083746921,
+        "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Read timed out. (read timeout=10)\"))"
+      ],
+      "binance": [
+        "connected",
+        1794083755669,
+        "stream.binance.com:443"
+      ],
+      "clob": [
+        "connected",
+        1794083748446,
+        ""
+      ],
+      "telegram": [
+        "ok",
+        1794082604456,
+        ""
+      ]
+    },
+    "counters": {
+      "twap_points": 1185,
+      "spot_points": 1186,
+      "pc_older_than_book": 10,
+      "trades": 3611,
+      "book_bbo_mismatch": 890,
+      "book_ooo": 50,
+      "clob_reconnects": 3,
+      "tick_changes": 4,
+      "rtds_silent_reconnects": 2,
+      "rtds_reconnects": 2,
+      "gamma_errors": 3,
+      "bn_reconnects": 2,
+      "bn_agg_gaps": 2
+    },
+    "account": {
+      "cash": 998.40352,
+      "reserved": 0.0,
+      "open_cost": 0,
+      "realized": -1.5964800000000021,
+      "start": 1000.0,
+      "book_equity": 998.40352,
+      "problems": []
+    },
+    "halts": [],
+    "clob_lag_ms": 69,
+    "loop_lag_ms": 1,
+    "working_orders": 0,
+    "open_positions": 0
+  },
+  "heartbeat_age_ms": 973,
+  "version_counters": [
+    {
+      "epoch": "exec-v1-provisional",
+      "from_market": 0,
+      "to_market": 1793646300,
+      "windows_settled": 26,
+      "adequately_observed": 13,
+      "eligible": 13,
+      "adequately_observed_v2": 21,
+      "eligible_v2": 21,
+      "v2_not_computed": 0,
+      "adequately_observed_v3": 0,
+      "eligible_v3": 0,
+      "v3_determinable": 0,
+      "v3_undeterminable": 26,
+      "v3_not_computed": 0,
+      "coverage_rules": {
+        "adequately_observed/eligible": "cov-v1-strict",
+        "*_v2": "cov-v2-connected-age5s (adopted 2026-11-02 21:10 Berlin)",
+        "*_v3": "cov-v3-healthy-fresh-nogap (adopted 2026-11-02 21:34 Berlin; current)"
+      },
+      "skipped_no_ref": 1,
+      "orders": 14,
+      "orders_with_fills": 8,
+      "fills": 8,
+      "fees_paid": 1.84999,
+      "positions": 8,
+      "positions_settled": 8,
+      "wins": 5,
+      "realized_pnl": 7.85881,
+      "open_cost_incl_fees": 0
+    },
+    {
+      "epoch": "exec-v2-2026-11-02",
+      "from_market": 1793646300,
+      "to_market": null,
+      "windows_settled": 101,
+      "adequately_observed": 2,
+      "eligible": 2,
+      "adequately_observed_v2": 63,
+      "eligible_v2": 62,
+      "v2_not_computed": 0,
+      "adequately_observed_v3": 10,
+      "eligible_v3": 9,
+      "v3_determinable": 82,
+      "v3_undeterminable": 19,
+      "v3_not_computed": 0,
+      "coverage_rules": {
+        "adequately_observed/eligible": "cov-v1-strict",
+        "*_v2": "cov-v2-connected-age5s (adopted 2026-11-02 21:10 Berlin)",
+        "*_v3": "cov-v3-healthy-fresh-nogap (adopted 2026-11-02 21:34 Berlin; current)"
+      },
+      "skipped_no_ref": 17,
+      "orders": 27,
+      "orders_with_fills": 22,
+      "fills": 23,
+      "fees_paid": 5.76689,
+      "positions": 22,
+      "positions_settled": 22,
+      "wins": 12,
+      "realized_pnl": -9.45529,
+      "open_cost_incl_fees": 0
+    }
+  ],
+  "fingerprint": {
+    "sim": "exec-v2-2026-11-02",
+    "params": "v1-2026-11-02",
+    "strategy": "plays-BC-v1-2026-11-02",
+    "plays": [
+      "B",
+      "C"
+    ],
+    "frozen": "5f81603afab4",
+    "risk": {
+      "base": 10.0,
+      "max_open": 100.0,
+      "daily": 30.0,
+      "weekly": 100.0,
+      "edge": 0.03,
+      "slip": 0.005
+    },
+    "latency": {
+      "order": 300,
+      "cancel": 300
+    },
+    "code": "d5a0f99feccf"
+  },
+  "window_status": [
+    {
+      "settled": 127,
+      "observed_v3": 10,
+      "eligible_v3": 9,
+      "undeterminable_v3": 45
+    }
+  ],
+  "window_exclusion_reasons": [
+    {
+      "cov_v3_status": "excluded: opening Chainlink reference missing",
+      "n": 15
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 105/240 s, book 0.454",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 107/240 s, book 0.500",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 108/240 s, book 0.521",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 111/240 s, book 0.463",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 129/240 s, book 0.613",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 132/240 s, book 0.754",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 133/240 s, book 0.650",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 14/240 s, book 0.058",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 145/240 s, book 0.608",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 148/240 s, book 0.812",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 157/240 s, book 0.804",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 159/240 s, book 0.867",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 166/240 s, book 0.713",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 168/240 s, book 0.708",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 187/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 188/240 s, book 0.800",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 192/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 198/240 s, book 1.000",
+      "n": 2
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 199/240 s, book 0.892",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 200/240 s, book 0.988",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 201/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 204/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 209/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 213/240 s, book 0.996",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 214/240 s, book 0.958",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 214/240 s, book 0.996",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 214/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 215/240 s, book 0.996",
+      "n": 2
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 216/240 s, book 0.996",
+      "n": 2
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 216/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 217/240 s, book 0.996",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 218/240 s, book 0.992",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 219/240 s, book 0.996",
+      "n": 3
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 219/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 220/240 s, book 0.988",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 220/240 s, book 0.996",
+      "n": 2
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 220/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 221/240 s, book 0.996",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 222/240 s, book 1.000",
+      "n": 2
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 224/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 225/240 s, book 0.992",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 225/240 s, book 1.000",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 226/240 s, book 1.000",
+      "n": 2
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 227/240 s, book 0.996",
+      "n": 2
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 34/240 s, book 0.212",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 36/240 s, book 0.171",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 91/240 s, book 0.396",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "not observed: binance v3 93/240 s, book 0.529",
+      "n": 1
+    },
+    {
+      "cov_v3_status": "ok",
+      "n": 10
+    },
+    {
+      "cov_v3_status": "undeterminable: bars lack aggTrade-id / receipt-lag evidence (recorded before cov-v3 instrumentation), so ID gaps and stale messages cannot be ruled out",
+      "n": 44
+    },
+    {
+      "cov_v3_status": "undeterminable: no saved Binance connection-state evidence before the window",
+      "n": 1
+    }
+  ],
+  "current_feed_transitions": {
+    "nov7": [
+      {
+        "feed": "binance",
+        "kind": "agg_gap",
+        "detail": "4109464304->4109465156",
+        "n": 1,
+        "last_ms": 1794073938831,
+        "last_berlin": "2026-11-07T18:52:18.831000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "agg_gap",
+        "detail": "4109474303->4109474601",
+        "n": 1,
+        "last_ms": 1794077788214,
+        "last_berlin": "2026-11-07T19:56:28.214000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "agg_gap",
+        "detail": "4109478290->4109478403",
+        "n": 1,
+        "last_ms": 1794079300823,
+        "last_berlin": "2026-11-07T20:21:40.823000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "agg_gap",
+        "detail": "4109486117->4109486188",
+        "n": 1,
+        "last_ms": 1794082850517,
+        "last_berlin": "2026-11-07T21:20:50.517000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "agg_gap",
+        "detail": "4109487956->4109488091",
+        "n": 1,
+        "last_ms": 1794083755966,
+        "last_berlin": "2026-11-07T21:35:55.966000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "connected",
+        "detail": "data-stream.binance.vision",
+        "n": 4,
+        "last_ms": 1794082849138,
+        "last_berlin": "2026-11-07T21:20:49.138000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "connected",
+        "detail": "stream.binance.com:443",
+        "n": 11,
+        "last_ms": 1794083755669,
+        "last_berlin": "2026-11-07T21:35:55.669000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "data-stream.binance.vision first fresh aggTrade a=4109465156 lag=151ms",
+        "n": 1,
+        "last_ms": 1794073938831,
+        "last_berlin": "2026-11-07T18:52:18.831000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "data-stream.binance.vision first fresh aggTrade a=4109474601 lag=215ms",
+        "n": 1,
+        "last_ms": 1794077788214,
+        "last_berlin": "2026-11-07T19:56:28.214000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "data-stream.binance.vision first fresh aggTrade a=4109478403 lag=209ms",
+        "n": 1,
+        "last_ms": 1794079300823,
+        "last_berlin": "2026-11-07T20:21:40.823000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "data-stream.binance.vision first fresh aggTrade a=4109486188 lag=208ms",
+        "n": 1,
+        "last_ms": 1794082850517,
+        "last_berlin": "2026-11-07T21:20:50.517000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109462632 lag=165ms",
+        "n": 1,
+        "last_ms": 1794073109502,
+        "last_berlin": "2026-11-07T18:38:29.502000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109466736 lag=154ms",
+        "n": 1,
+        "last_ms": 1794074677636,
+        "last_berlin": "2026-11-07T19:04:37.636000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109467113 lag=24ms",
+        "n": 1,
+        "last_ms": 1794074906434,
+        "last_berlin": "2026-11-07T19:08:26.434000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109469244 lag=232ms",
+        "n": 1,
+        "last_ms": 1794075486197,
+        "last_berlin": "2026-11-07T19:18:06.197000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109469674 lag=248ms",
+        "n": 1,
+        "last_ms": 1794075641349,
+        "last_berlin": "2026-11-07T19:20:41.349000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109477381 lag=196ms",
+        "n": 1,
+        "last_ms": 1794078943053,
+        "last_berlin": "2026-11-07T20:15:43.053000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109478148 lag=205ms",
+        "n": 1,
+        "last_ms": 1794079154422,
+        "last_berlin": "2026-11-07T20:19:14.422000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109479069 lag=204ms",
+        "n": 1,
+        "last_ms": 1794079710541,
+        "last_berlin": "2026-11-07T20:28:30.541000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109484875 lag=215ms",
+        "n": 1,
+        "last_ms": 1794082107441,
+        "last_berlin": "2026-11-07T21:08:27.441000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109485822 lag=194ms",
+        "n": 1,
+        "last_ms": 1794082602732,
+        "last_berlin": "2026-11-07T21:16:42.732000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109488091 lag=207ms",
+        "n": 1,
+        "last_ms": 1794083755966,
+        "last_berlin": "2026-11-07T21:35:55.966000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "disconnected",
+        "detail": "TimeoutError()",
+        "n": 5,
+        "last_ms": 1794083753380,
+        "last_berlin": "2026-11-07T21:35:53.380000+01:00"
+      },
+      {
+        "feed": "clob",
+        "kind": "connected",
+        "detail": "",
+        "n": 17,
+        "last_ms": 1794083748446,
+        "last_berlin": "2026-11-07T21:35:48.446000+01:00"
+      },
+      {
+        "feed": "clob",
+        "kind": "disconnected",
+        "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)",
+        "n": 1,
+        "last_ms": 1794077243264,
+        "last_berlin": "2026-11-07T19:47:23.264000+01:00"
+      },
+      {
+        "feed": "clob",
+        "kind": "disconnected",
+        "detail": "ConnectionClosedError(None, None, None)",
+        "n": 1,
+        "last_ms": 1794082628312,
+        "last_berlin": "2026-11-07T21:17:08.312000+01:00"
+      },
+      {
+        "feed": "clob",
+        "kind": "disconnected",
+        "detail": "RuntimeError('clob ws silent 30s')",
+        "n": 5,
+        "last_ms": 1794083746864,
+        "last_berlin": "2026-11-07T21:35:46.864000+01:00"
+      },
+      {
+        "feed": "rtds",
+        "kind": "connected",
+        "detail": "fresh twap after 0.1s",
+        "n": 4,
+        "last_ms": 1794074905560,
+        "last_berlin": "2026-11-07T19:08:25.560000+01:00"
+      },
+      {
+        "feed": "rtds",
+        "kind": "connected",
+        "detail": "fresh twap after 0.2s",
+        "n": 11,
+        "last_ms": 1794083748611,
+        "last_berlin": "2026-11-07T21:35:48.611000+01:00"
+      },
+      {
+        "feed": "rtds",
+        "kind": "disconnected",
+        "detail": "RuntimeError('rtds connected but no fresh twap for 20s')",
+        "n": 5,
+        "last_ms": 1794083746801,
+        "last_berlin": "2026-11-07T21:35:46.801000+01:00"
+      },
+      {
+        "feed": "rtds",
+        "kind": "subscribing",
+        "detail": "",
+        "n": 15,
+        "last_ms": 1794083748419,
+        "last_berlin": "2026-11-07T21:35:48.419000+01:00"
+      }
+    ],
+    "since_audit_1917": [
+      {
+        "feed": "binance",
+        "kind": "agg_gap",
+        "detail": "4109474303->4109474601",
+        "n": 1,
+        "last_ms": 1794077788214,
+        "last_berlin": "2026-11-07T19:56:28.214000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "agg_gap",
+        "detail": "4109478290->4109478403",
+        "n": 1,
+        "last_ms": 1794079300823,
+        "last_berlin": "2026-11-07T20:21:40.823000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "agg_gap",
+        "detail": "4109486117->4109486188",
+        "n": 1,
+        "last_ms": 1794082850517,
+        "last_berlin": "2026-11-07T21:20:50.517000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "agg_gap",
+        "detail": "4109487956->4109488091",
+        "n": 1,
+        "last_ms": 1794083755966,
+        "last_berlin": "2026-11-07T21:35:55.966000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "connected",
+        "detail": "data-stream.binance.vision",
+        "n": 3,
+        "last_ms": 1794082849138,
+        "last_berlin": "2026-11-07T21:20:49.138000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "connected",
+        "detail": "stream.binance.com:443",
+        "n": 8,
+        "last_ms": 1794083755669,
+        "last_berlin": "2026-11-07T21:35:55.669000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "data-stream.binance.vision first fresh aggTrade a=4109474601 lag=215ms",
+        "n": 1,
+        "last_ms": 1794077788214,
+        "last_berlin": "2026-11-07T19:56:28.214000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "data-stream.binance.vision first fresh aggTrade a=4109478403 lag=209ms",
+        "n": 1,
+        "last_ms": 1794079300823,
+        "last_berlin": "2026-11-07T20:21:40.823000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "data-stream.binance.vision first fresh aggTrade a=4109486188 lag=208ms",
+        "n": 1,
+        "last_ms": 1794082850517,
+        "last_berlin": "2026-11-07T21:20:50.517000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109469244 lag=232ms",
+        "n": 1,
+        "last_ms": 1794075486197,
+        "last_berlin": "2026-11-07T19:18:06.197000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109469674 lag=248ms",
+        "n": 1,
+        "last_ms": 1794075641349,
+        "last_berlin": "2026-11-07T19:20:41.349000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109477381 lag=196ms",
+        "n": 1,
+        "last_ms": 1794078943053,
+        "last_berlin": "2026-11-07T20:15:43.053000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109478148 lag=205ms",
+        "n": 1,
+        "last_ms": 1794079154422,
+        "last_berlin": "2026-11-07T20:19:14.422000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109479069 lag=204ms",
+        "n": 1,
+        "last_ms": 1794079710541,
+        "last_berlin": "2026-11-07T20:28:30.541000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109484875 lag=215ms",
+        "n": 1,
+        "last_ms": 1794082107441,
+        "last_berlin": "2026-11-07T21:08:27.441000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109485822 lag=194ms",
+        "n": 1,
+        "last_ms": 1794082602732,
+        "last_berlin": "2026-11-07T21:16:42.732000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "data_flowing",
+        "detail": "stream.binance.com:443 first fresh aggTrade a=4109488091 lag=207ms",
+        "n": 1,
+        "last_ms": 1794083755966,
+        "last_berlin": "2026-11-07T21:35:55.966000+01:00"
+      },
+      {
+        "feed": "binance",
+        "kind": "disconnected",
+        "detail": "TimeoutError()",
+        "n": 4,
+        "last_ms": 1794083753380,
+        "last_berlin": "2026-11-07T21:35:53.380000+01:00"
+      },
+      {
+        "feed": "clob",
+        "kind": "connected",
+        "detail": "",
+        "n": 13,
+        "last_ms": 1794083748446,
+        "last_berlin": "2026-11-07T21:35:48.446000+01:00"
+      },
+      {
+        "feed": "clob",
+        "kind": "disconnected",
+        "detail": "ConnectionClosedError(Close(code=1013, reason='slow consumer: send buffer full'), Close(code=1013, reason='slow consumer: send buffer full'), True)",
+        "n": 1,
+        "last_ms": 1794077243264,
+        "last_berlin": "2026-11-07T19:47:23.264000+01:00"
+      },
+      {
+        "feed": "clob",
+        "kind": "disconnected",
+        "detail": "ConnectionClosedError(None, None, None)",
+        "n": 1,
+        "last_ms": 1794082628312,
+        "last_berlin": "2026-11-07T21:17:08.312000+01:00"
+      },
+      {
+        "feed": "clob",
+        "kind": "disconnected",
+        "detail": "RuntimeError('clob ws silent 30s')",
+        "n": 4,
+        "last_ms": 1794083746864,
+        "last_berlin": "2026-11-07T21:35:46.864000+01:00"
+      },
+      {
+        "feed": "rtds",
+        "kind": "connected",
+        "detail": "fresh twap after 0.2s",
+        "n": 11,
+        "last_ms": 1794083748611,
+        "last_berlin": "2026-11-07T21:35:48.611000+01:00"
+      },
+      {
+        "feed": "rtds",
+        "kind": "disconnected",
+        "detail": "RuntimeError('rtds connected but no fresh twap for 20s')",
+        "n": 4,
+        "last_ms": 1794083746801,
+        "last_berlin": "2026-11-07T21:35:46.801000+01:00"
+      },
+      {
+        "feed": "rtds",
+        "kind": "subscribing",
+        "detail": "",
+        "n": 11,
+        "last_ms": 1794083748419,
+        "last_berlin": "2026-11-07T21:35:48.419000+01:00"
+      }
+    ]
+  },
+  "largest_saved_receipt_gaps_nov7": {
+    "rtds": [
+      {
+        "seconds": 602.275,
+        "start": "2026-11-07T18:54:34.410000+01:00",
+        "end": "2026-11-07T19:04:36.685000+01:00"
+      },
+      {
+        "seconds": 318.377,
+        "start": "2026-11-07T19:12:46.572000+01:00",
+        "end": "2026-11-07T19:18:04.949000+01:00"
+      },
+      {
+        "seconds": 314.054,
+        "start": "2026-11-07T18:46:51.263000+01:00",
+        "end": "2026-11-07T18:52:05.317000+01:00"
+      },
+      {
+        "seconds": 271.277,
+        "start": "2026-11-07T21:12:10.011000+01:00",
+        "end": "2026-11-07T21:16:41.288000+01:00"
+      },
+      {
+        "seconds": 244.115,
+        "start": "2026-11-07T20:24:24.880000+01:00",
+        "end": "2026-11-07T20:28:28.995000+01:00"
+      }
+    ],
+    "rtds_last_receipt": "2026-11-07T21:36:04.377000+01:00",
+    "binance": [
+      {
+        "seconds": 601.256,
+        "start": "2026-11-07T18:54:36.647000+01:00",
+        "end": "2026-11-07T19:04:37.903000+01:00"
+      },
+      {
+        "seconds": 328.132,
+        "start": "2026-11-07T18:46:50.699000+01:00",
+        "end": "2026-11-07T18:52:18.831000+01:00"
+      },
+      {
+        "seconds": 316.117,
+        "start": "2026-11-07T19:12:50.103000+01:00",
+        "end": "2026-11-07T19:18:06.220000+01:00"
+      },
+      {
+        "seconds": 273.83,
+        "start": "2026-11-07T21:12:08.902000+01:00",
+        "end": "2026-11-07T21:16:42.732000+01:00"
+      },
+      {
+        "seconds": 245.452,
+        "start": "2026-11-07T20:24:25.139000+01:00",
+        "end": "2026-11-07T20:28:30.591000+01:00"
+      }
+    ],
+    "binance_last_receipt": "2026-11-07T21:36:06.145000+01:00"
+  },
+  "incident_classes_open": [],
+  "post_audit_new_orders": 7,
+  "post_audit_fills": 6,
+  "caution": "Feed transitions are not independent incidents; retries while already disconnected can be suppressed. Saved aggregate receipt gaps are not exact complete fresh-data downtime.",
+  "http/healthz": 200,
+  "http/": 401
+}

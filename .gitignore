@@ -1,0 +1,42 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Databases & runtime data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-*
+data/
+dashboard/data/
+backtest/data/
+
+# Logs, locks, PIDs & runtime state
+logs/
+logs.pre-repair-*/
+run/
+dashboard/run/
+*.log
+*.pid
+*.lock
+
+# Backup / scratch artifacts
+*.pre-*
+*.old-proxy
+
+# Python & tooling caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS files
+.DS_Store
+Thumbs.db

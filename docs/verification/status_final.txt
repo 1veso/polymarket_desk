@@ -1,0 +1,7 @@
+service: running  supervisor pid: 297159
+status:  holding — working orders/open positions
+since:   2026-11-02T21:39:30+01:00  pid 297170  BTC(binance) 76910.01  binance age 777 ms  twap age 4452 ms
+account: cash $1004.83 reserved $0.00 open-cost $9.69 equity(book) $1014.51 realized $+14.51 recon OK
+halts:   none   working orders 0  open positions 1
+feeds:   rtds=connected, gamma=ok, binance=connected, clob=connected, telegram=ok
+windows: {'settled': 44, 'adequately_observed_v1_strict': 13, 'eligible_v1_strict': 13, 'adequately_observed_v2': 36, 'eligible_v2': 36, 'adequately_observed_v3': 0, 'eligible_v3': 0, 'v3_coverage_undeterminable': 44, 'coverage_rule_current': 'cov-v3-healthy-fresh-nogap (adopted 2026-11-02 21:34 Berlin)', 'skipped_no_ref': 3, 'target': 500}  orders 21 fills 13 settlements 44 telegram-unsent 0

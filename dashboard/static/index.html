@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09090B">
+<meta name="robots" content="noindex,nofollow">
+<title>POLYMARKET DESK · BTC 5-minute</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 6-8 3 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div><h1>POLYMARKET DESK</h1><div class="sub">BTC · 5-minute markets</div></div>
+  </div>
+  <div class="badges">
+    <span class="pill paper">PAPER EXECUTION</span>
+    <span class="pill live" id="liveBadge" hidden>LIVE MARKET DATA</span>
+    <span class="pill warn" id="staleBadge" hidden>MARKET DATA STALE</span>
+    <span class="conn" id="conn" title="dashboard connection"><i></i><span id="connTxt">connecting</span></span>
+  </div>
+</header>
+<div class="ticker" id="ticker" aria-label="market strip"><div class="track" id="track"></div></div>
+<div id="banners"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<main class="grid">
+  <section class="card hero" id="hero" style="grid-area:hero">
+    <div class="hero-top">
+      <div>
+        <div class="lbl">Account equity <span class="muted">· marked at best bid</span></div>
+        <div class="equity num" id="equity">—</div>
+        <div class="epochnet" id="epochNet">—</div>
+      </div>
+      <div class="floatwrap" id="floatwrap"></div>
+    </div>
+    <div class="kv3">
+      <div><span>Cash</span><b class="num" id="cash">—</b></div>
+      <div><span>Reserved</span><b class="num" id="reserved">—</b></div>
+      <div><span>Open value</span><b class="num" id="openv">—</b></div>
+      <div><span>Realized</span><b class="num" id="realized">—</b></div>
+      <div><span>Unrealized</span><b class="num" id="unreal">—</b></div>
+      <div><span>Fees paid</span><b class="num" id="fees">—</b></div>
+    </div>
+    <div class="chart-head">
+      <div class="seg" id="period" role="tablist">
+        <button data-p="run" class="on">Current run</button><button data-p="today">Today</button><button data-p="hist">History</button>
+      </div>
+      <div class="legend" id="legend"><span class="lg mtm"></span>marked equity <span class="lg led"></span>realized (ledger)</div>
+    </div>
+    <div class="chart" id="chart"><svg id="svg" preserveAspectRatio="none"></svg><div class="tip" id="tip" hidden></div><div class="chart-empty" id="chartEmpty" hidden></div></div>
+    <div class="epochs" id="epochs"></div>
+  </section>
+
+  <section class="card market" style="grid-area:market">
+    <div class="ph"><h2>Current market</h2><span class="mono muted" id="mktTimes">—</span></div>
+    <a class="mktname" id="mktName" target="_blank" rel="noopener noreferrer">—</a>
+    <div class="mkt-main">
+      <div class="countdown num" id="countdown">--:--</div>
+      <div class="sides">
+        <div class="side up"><span>UP</span><b class="num" id="upPx">—</b><small id="upSub">bid / ask</small></div>
+        <div class="side down"><span>DOWN</span><b class="num" id="downPx">—</b><small id="downSub">bid / ask</small></div>
+      </div>
+    </div>
+    <div class="refs">
+      <div><span>Price to beat</span><b class="num" id="ptb">—</b><small id="ptbSrc">Chainlink TWAP-60 at open</small></div>
+      <div><span>Chainlink ref</span><b class="num" id="twap">—</b><small id="twapSrc">—</small></div>
+      <div><span>Binance BTC/USDT</span><b class="num" id="bn">—</b><small id="bnSrc">—</small></div>
+    </div>
+    <div class="phasebar" id="phasebar"><div class="seg-a">A</div><div class="seg-b">B</div><div class="seg-c">C</div><div class="seg-h">HANDS OFF</div><div class="cursor" id="cursor"></div></div>
+    <div class="handsoff" id="handsoff" hidden>HANDS OFF — MONITORING / SETTLEMENT</div>
+    <div class="plays" id="plays"></div>
+  </section>
+
+  <section class="card comps" style="grid-area:comps">
+    <div class="ph"><h2>Pipeline</h2><span class="muted small">Watcher → Brain → Guard → Executor</span></div>
+    <div id="comps"></div>
+  </section>
+
+  <section class="card log" style="grid-area:log">
+    <div class="ph"><h2>Decision stream</h2>
+      <div class="ctl"><div class="seg sm" id="filter"><button data-f="all" class="on">All</button><button data-f="trades">Trades</button><button data-f="rejections">Rejections</button><button data-f="faults">Faults</button></div>
+      <button class="ghost" id="pause" aria-pressed="false">Pause</button></div></div>
+    <div class="logbox" id="logbox"><ol id="loglist"></ol></div>
+    <div class="newmsg" id="newmsg" hidden></div>
+  </section>
+
+  <section class="card posn" style="grid-area:pos">
+    <div class="ph"><h2>Orders &amp; positions</h2><span class="muted small" id="posCount"></span></div>
+    <div id="positions"></div>
+  </section>
+
+  <section class="card rej" style="grid-area:rej">
+    <div class="ph"><h2>Why entries were skipped</h2>
+      <div class="seg sm" id="rejScope"><button data-s="epoch" class="on">This version</button><button data-s="today">Today</button><button data-s="all">All</button></div></div>
+    <div class="rejgrid" id="rejgrid"></div>
+    <p class="def" id="rejDef"></p>
+  </section>
+
+  <section class="card risk" style="grid-area:risk">
+    <div class="ph"><h2>Risk · Guard</h2><span class="pill sm" id="haltPill">—</span></div>
+    <div id="risk"></div>
+  </section>
+
+  <section class="card trial" style="grid-area:trial">
+    <div class="ph"><h2>Trial progress</h2><span class="mono muted small" id="ver">—</span></div>
+    <div id="trial"></div>
+  </section>
+
+  <section class="card ops" style="grid-area:ops">
+    <div class="ph"><h2>Operations</h2><span class="mono muted small" id="lastUpd">—</span></div>
+    <div id="ops"></div>
+    <p class="def">Host reboot recovery is <b>not verified</b>: process crashes, hangs, kills and cold starts were tested, but no reboot was performed on this shared host. A fresh heartbeat proves the service is running now — it is not proof that it would come back after a host reboot. Read-only view: this page has no trading controls.</p>
+  </section>
+</main>
+<footer class="foot muted small">Read-only presentation of the paper desk ledger &amp; market data · no orders are ever sent to an exchange · times Europe/Berlin</footer>
+<script src="/app.js"></script>
+</body>
+</html>

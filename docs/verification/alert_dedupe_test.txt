@@ -1,0 +1,44 @@
+ALERT DEDUPE (incident) SANDBOX TEST - script /tmp/inc_sandbox.sh (copy saved below)
+=== 2026-11-02T21:19:08+01:00 sandbox /tmp/btc5m-ctest (copy of code at this time, fresh DBs, no .env)
+started supervisor pid 284170
+SIGSTOP service 284180 (hang #1)
+new service 284837; SIGSTOP (hang #2)
+new service ; SIGKILL (crash)
+kill: usage: kill [-s sigspec | -n signum | -sigspec] pid | jobspec ... or kill -l [sigspec]
+after crash-loop backoff: service 285206; waiting 100 s healthy
+-- supervisor log
+2026-11-02T21:19:49+01:00 supervisor: FAULT heartbeat_kill: service pid 284180 heartbeat stale 15s; killed and restarted by supervisor
+2026-11-02T21:20:22+01:00 supervisor: FAULT heartbeat_kill: service pid 284837 heartbeat stale 18s; killed and restarted by supervisor
+-- incidents
+(1, 'service', 2, 1, 'SUPERVISOR KILLED A HUNG SERVICE at 21:19:49 Berlin: service pid 284180 heartbeat stale 15')
+-- outbox (fault/recovery/status/halt rows)
+(1, 'fault', 'inc-1-open', '[btc5m PAPER] FAULT (service incident #1): SUPERVISOR KILLED A HUNG SERVICE at 21:19:49 Berlin. service pid 284180 heartbeat stale 15s; killed and res')
+(2, 'recovery', 'inc-1-close', '[btc5m PAPER] RECOVERED (service incident #1) after 1.8 min, 2 fault event(s). service pid 285206 running and heartbeating for 60 s')
+stopped
+
+Note: the scripted SIGKILL step found no service (it was mid-restart after hang #2), so this run exercised 2 consecutive hang kills; crash/crash-loop + unclean-restart joining one incident is covered by tests/test_desk.py::test_one_alert_per_fault_and_one_per_recovery_across_supervisor_and_service.
+Unit tests: 53 passed in 4.08s
+--- script
+#!/bin/bash
+# sandbox incident-dedupe test: copy of current code, fresh sandbox DBs, no Telegram creds (alerts stay in the sandbox outbox)
+set -u
+S=/tmp/btc5m-ctest; R=/workspace/btc5m-desk
+echo "=== $(date -Iseconds) sandbox $S (copy of code at this time, fresh DBs, no .env)"
+(cd $S && bin/stop.sh >/dev/null 2>&1)
+rm -rf $S/btc5m $S/bin $S/desk.py $S/data $S/run $S/logs; cp -r $R/btc5m $R/bin $R/desk.py $S/; mkdir -p $S/data $S/run $S/logs
+ln -sfn $R/.venv $S/.venv 2>/dev/null
+cd $S; export BTC5M_HB_STALE_S=10 BTC5M_GRACE_S=15
+bin/start.sh; sleep 25
+svc() { pgrep -f "$S/desk.py run" | head -1; }
+P=$(svc); echo "SIGSTOP service $P (hang #1)"; kill -STOP $P; sleep 30
+P=$(svc); echo "new service $P; SIGSTOP (hang #2)"; kill -STOP $P; sleep 30
+P=$(svc); echo "new service $P; SIGKILL (crash)"; kill -KILL $P; sleep 10
+sleep 60; P=$(svc); echo "after crash-loop backoff: service $P; waiting 100 s healthy"; sleep 100
+echo "-- supervisor log"; grep -h "FAULT\|crash loop" logs/supervisor.log
+echo "-- incidents"; .venv/bin/python - <<'PY'
+import sqlite3; d=sqlite3.connect("file:/tmp/btc5m-ctest/data/desk.db?mode=ro",uri=True)
+for r in d.execute("SELECT id,cls,n,closed_ms IS NOT NULL,substr(first_detail,1,90) FROM incidents"): print(r)
+print("-- outbox (fault/recovery/status/halt rows)")
+for r in d.execute("SELECT id,kind,dedupe_key,substr(text,1,150) FROM outbox WHERE kind IN ('fault','recovery','status','halt') ORDER BY id"): print(r)
+PY
+bin/stop.sh

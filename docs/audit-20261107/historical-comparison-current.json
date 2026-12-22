@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-07T19:59:25.352566+01:00",
+  "pid1": "/tini -- /pod-daemon --ssh-auth-sock-path /run/host-services/ssh-auth.sock --ssh-auth-vsock-port 52 --pod-identity-sock-path /run/cursor/api.sock ",
+  "agent_cgroup": "0::/agent",
+  "current_package": "156.0.8078.47-1",
+  "image_script_version": "ea33472",
+  "image_file_mtimes_not_rollout_dates": {
+    "/usr/local/bin/box-browser-firewall.sh": "2026-11-05T22:36:37+01:00",
+    "/usr/local/share/sand-box-scripts/version": "2026-11-05T22:42:21+01:00",
+    "/tmp/sand-browser-firewall": "2026-11-07T19:13:22.401232+01:00"
+  },
+  "boot_time": "2026-11-07T19:14:27+01:00",
+  "display4_ids": {
+    "9383": {
+      "net": "net:[4026531840]",
+      "cgroup": "0::/agent"
+    },
+    "11625": {
+      "net": "net:[4026531840]",
+      "cgroup": "0::/interactive/browser"
+    },
+    "11726": {
+      "net": "net:[4026531840]",
+      "cgroup": "0::/interactive/browser"
+    }
+  }
+}

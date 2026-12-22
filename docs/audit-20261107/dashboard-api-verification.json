@@ -1,0 +1,289 @@
+{
+  "/": 401,
+  "/api/snapshot": 401,
+  "/.env": 401,
+  "/../.env": 401,
+  "auth_status": 200,
+  "sensitive_config_leaked": false,
+  "env_mode": "0o600",
+  "identity": true,
+  "strategy_rows": 6,
+  "fingerprint": {
+    "sim": "exec-v2-2026-11-02",
+    "params": "v1-2026-11-02",
+    "strategy": "plays-BC-v1-2026-11-02",
+    "plays": [
+      "B",
+      "C"
+    ],
+    "frozen": "5f81603afab4",
+    "risk": {
+      "base": 10.0,
+      "max_open": 100.0,
+      "daily": 30.0,
+      "weekly": 100.0,
+      "edge": 0.03,
+      "slip": 0.005
+    },
+    "latency": {
+      "order": 300,
+      "cancel": 300
+    },
+    "code": "d5a0f99feccf"
+  },
+  "engine": {
+    "available": true,
+    "heartbeat_ms": 1794075637520,
+    "heartbeat_age_ms": 1899,
+    "pid": 7238,
+    "started_ms": 1794075484234,
+    "status": "running",
+    "reason": "scanning",
+    "epoch": "exec-v2-2026-11-02",
+    "sim": "exec-v2-2026-11-02",
+    "params": "v1-2026-11-02",
+    "feeds": {
+      "rtds": [
+        "connected",
+        1794075484949,
+        "fresh twap after 0.2s"
+      ],
+      "gamma": [
+        "ok",
+        1794075484923,
+        ""
+      ],
+      "binance": [
+        "connected",
+        1794075485739,
+        "stream.binance.com:443"
+      ],
+      "clob": [
+        "connected",
+        1794075485836,
+        ""
+      ],
+      "telegram": [
+        "ok",
+        1794075488300,
+        ""
+      ]
+    },
+    "counters": {
+      "twap_points": 208,
+      "spot_points": 208,
+      "trades": 403,
+      "book_ooo": 10,
+      "book_bbo_mismatch": 106,
+      "tick_changes": 4
+    },
+    "halts": [],
+    "bn_price": 75878.72,
+    "bn_age_ms": 254,
+    "twap_age_ms": 2452,
+    "clob_lag_ms": 110,
+    "loop_lag_ms": 1,
+    "trading_processes": [
+      9351
+    ],
+    "trading_process_count": 1
+  },
+  "account": {
+    "equity_marked_at_bid": 985.1884,
+    "book_equity": 985.18836,
+    "start_balance": 1000.0,
+    "free_cash": 985.18836,
+    "reserved_cash": 0.0,
+    "open_value_at_bid": 0.0,
+    "open_cost": 0,
+    "realized": -14.81164,
+    "unrealized_at_bid": 0.0,
+    "fees_total": 5.27434,
+    "identity_ok": true,
+    "problems": [],
+    "marks_stale": 0,
+    "current_epoch": {
+      "label": "exec-v2-2026-11-02",
+      "from_market": 1793646300,
+      "baseline": 1007.85881,
+      "baseline_definition": "start balance + realized P&L of earlier epochs (actual account book equity when this epoch began)",
+      "realized": -22.67045,
+      "unrealized_at_bid": 0,
+      "net": -22.6704,
+      "net_pct": -2.249
+    },
+    "epochs": [
+      {
+        "label": "exec-v1-provisional",
+        "from_market": 0,
+        "to_market": 1793646300,
+        "realized": 7.85881,
+        "fees": 1.84999,
+        "wins": 5,
+        "settled": 8,
+        "losses": 3,
+        "positions": 8,
+        "orders": 14,
+        "fills": 8,
+        "windows_settled": 26,
+        "observed_v1": 13,
+        "observed_v2": 21,
+        "observed_v3": 0,
+        "eligible_v3": 0,
+        "v3_undeterminable": 26,
+        "skipped_no_ref": 1,
+        "provisional": true
+      },
+      {
+        "label": "exec-v2-2026-11-02",
+        "from_market": 1793646300,
+        "to_market": null,
+        "realized": -22.67045,
+        "fees": 3.42435,
+        "wins": 10,
+        "settled": 16,
+        "losses": 6,
+        "positions": 16,
+        "orders": 20,
+        "fills": 17,
+        "windows_settled": 74,
+        "observed_v1": 2,
+        "observed_v2": 47,
+        "observed_v3": 9,
+        "eligible_v3": 8,
+        "v3_undeterminable": 19,
+        "skipped_no_ref": 12,
+        "provisional": false
+      }
+    ],
+    "strategies": [
+      {
+        "epoch": "exec-v1-provisional",
+        "provisional": true,
+        "play": "A",
+        "settled": 1,
+        "wins": 0,
+        "losses": 1,
+        "net_pnl": -4.7,
+        "settled_fees": 0.0,
+        "cost": 4.7,
+        "orders": 2,
+        "orders_with_fills": 1,
+        "rejected": 0,
+        "fills": 1,
+        "shares": 10.0,
+        "fees_paid": 0.0,
+        "completed_windows": 26,
+        "qualified_windows": 0
+      },
+      {
+        "epoch": "exec-v1-provisional",
+        "provisional": true,
+        "play": "B",
+        "settled": 4,
+        "wins": 4,
+        "losses": 0,
+        "net_pnl": 10.87878,
+        "settled_fees": 0.59282,
+        "cost": 38.8784,
+        "orders": 8,
+        "orders_with_fills": 4,
+        "rejected": 0,
+        "fills": 4,
+        "shares": 50.35,
+        "fees_paid": 0.59282,
+        "completed_windows": 26,
+        "qualified_windows": 0
+      },
+      {
+        "epoch": "exec-v1-provisional",
+        "provisional": true,
+        "play": "C",
+        "settled": 3,
+        "wins": 1,
+        "losses": 2,
+        "net_pnl": 1.6800300000000012,
+        "settled_fees": 1.25717,
+        "cost": 26.0028,
+        "orders": 4,
+        "orders_with_fills": 3,
+        "rejected": 0,
+        "fills": 3,
+        "shares": 84.67,
+        "fees_paid": 1.25717,
+        "completed_windows": 26,
+        "qualified_windows": 0
+      },
+      {
+        "epoch": "exec-v2-2026-11-02",
+        "provisional": false,
+        "play": "A",
+        "settled": 0,
+        "wins": 0,
+        "losses": 0,
+        "net_pnl": 0,
+        "settled_fees": 0,
+        "cost": 0,
+        "orders": 0,
+        "orders_with_fills": 0,
+        "rejected": 0,
+        "fills": 0,
+        "shares": 0,
+        "fees_paid": 0,
+        "completed_windows": 74,
+        "qualified_windows": 8
+      },
+      {
+        "epoch": "exec-v2-2026-11-02",
+        "provisional": false,
+        "play": "B",
+        "settled": 10,
+        "wins": 9,
+        "losses": 1,
+        "net_pnl": 0.5736199999999998,
+        "settled_fees": 0.75798,
+        "cost": 96.0584,
+        "orders": 14,
+        "orders_with_fills": 10,
+        "rejected": 0,
+        "fills": 11,
+        "shares": 108.78,
+        "fees_paid": 0.75798,
+        "completed_windows": 74,
+        "qualified_windows": 8
+      },
+      {
+        "epoch": "exec-v2-2026-11-02",
+        "provisional": false,
+        "play": "C",
+        "settled": 6,
+        "wins": 1,
+        "losses": 5,
+        "net_pnl": -23.24407,
+        "settled_fees": 2.66637,
+        "cost": 54.5777,
+        "orders": 6,
+        "orders_with_fills": 6,
+        "rejected": 0,
+        "fills": 6,
+        "shares": 182.09,
+        "fees_paid": 2.66637,
+        "completed_windows": 74,
+        "qualified_windows": 8
+      }
+    ],
+    "today": {
+      "settled": 0,
+      "wins": 0,
+      "losses": 0,
+      "realized": 0,
+      "fees": 0
+    }
+  },
+  "headers": {
+    "Cache-Control": "no-store",
+    "Referrer-Policy": "no-referrer",
+    "X-Frame-Options": "DENY",
+    "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'"
+  }
+}

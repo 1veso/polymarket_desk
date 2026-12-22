@@ -1,0 +1,10 @@
+service: running  supervisor pid: 9340
+status:  running — scanning
+since:   2026-11-07T19:20:39+01:00  pid 9351  BTC(binance) 75870.59  binance age 299 ms  twap age 942 ms
+account: cash $985.19 reserved $0.00 open-cost $0.00 equity(book) $985.19 realized $-14.81 recon OK
+halts:   none   working orders 0  open positions 0
+feeds:   rtds=connected, gamma=ok, binance=connected, clob=connected
+windows: {'settled': 101, 'adequately_observed_v1_strict': 15, 'eligible_v1_strict': 15, 'adequately_observed_v2': 68, 'eligible_v2': 67, 'adequately_observed_v3': 9, 'eligible_v3': 8, 'v3_coverage_undeterminable': 45, 'coverage_rule_current': 'cov-v3-healthy-fresh-nogap (adopted 2026-11-02 21:34 Berlin)', 'skipped_no_ref': 13, 'target': 500}  orders 34 fills 25 settlements 101 telegram-unsent 0
+dashboard: running · server pid 9383 · loop pid 9379 · http://127.0.0.1:8795/ · healthz=ok
+access: open http://127.0.0.1:8795/?t=<DASHBOARD_TOKEN from .env> once; the token is then kept in an HttpOnly cookie
+2026-11-07T19:22:51,368446012+01:00
